@@ -525,7 +525,7 @@
         {
           "id": "n4-44-e12", "type": "choice", "uses": [],
           "jp": "{明日|あした}から{毎日|まいにち}{走|はし}る＿です。", "fr": "À partir de demain, je compte courir tous les jours.",
-          "choices": ["つもり", "たい", "ほしい", "ため"], "a": 0,
+          "choices": ["つもり", "たい", "ほしい", "つもりの"], "a": 0,
           "explain": "Verbe (dictionnaire) + つもりです. たい se colle à la base ます ({走|はし}りたい)."
         }
       ]

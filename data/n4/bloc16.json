@@ -345,7 +345,7 @@
         {
           "id": "n4-79-e12", "type": "choice", "uses": [],
           "jp": "お{客|きゃく}さまは{何|なに}を＿か。", "fr": "Que désirez-vous prendre (à manger, à boire) ?",
-          "choices": ["{召|め}し{上|あ}がります", "いただきます", "{食|た}べさせます", "さしあげます"], "a": 0,
+          "choices": ["{召|め}し{上|あ}がります", "いただきます", "{召|め}し{上|あ}がりります", "さしあげます"], "a": 0,
           "explain": "Action du client : honorifique {召|め}し{上|あ}がる."
         }
       ]
@@ -415,7 +415,7 @@
         {
           "id": "n4-80-e03", "type": "choice", "uses": [],
           "jp": "{明日|あした}、そちらに＿。", "fr": "Demain, je viendrai chez vous.",
-          "choices": ["まいります", "いらっしゃいます", "まいられます", "おります"], "a": 0,
+          "choices": ["まいります", "まいられます", "まいりります", "まいるます"], "a": 0,
           "explain": "Mon action : modestie まいる."
         },
         {
@@ -519,14 +519,14 @@
         {
           "id": "n4-81-e01", "type": "choice", "uses": [],
           "jp": "{先生|せんせい}はもうお{帰|かえ}り＿。", "fr": "Le professeur est déjà rentré.",
-          "choices": ["になりました", "しました", "いたしました", "くださいました"], "a": 0,
+          "choices": ["になりました", "しました", "いたしました", "なりました"], "a": 0,
           "explain": "Action du professeur : お〜になる."
         },
         {
           "id": "n4-81-e02", "type": "choice", "uses": [],
-          "jp": "お{荷物|にもつ}をお{持|も}ち＿。", "fr": "Je vais porter vos bagages.",
-          "choices": ["します", "になります", "なさいます", "くださいます"], "a": 0,
-          "explain": "Mon action : お〜する."
+          "q": "Tu proposes de porter les bagages d'un client. Que dis-tu ?",
+          "choices": ["お{荷物|にもつ}をお{持|も}ちします。", "お{荷物|にもつ}をお{持|も}ちになります。", "お{荷物|にもつ}をお{持|も}ちください。", "お{荷物|にもつ}を{持|も}たせます。"], "a": 0,
+          "explain": "Mon action envers le client : お〜する."
         },
         {
           "id": "n4-81-e03", "type": "choice", "uses": [],

@@ -10,11 +10,11 @@ Appli web perso pour apprendre la grammaire japonaise (JLPT N5 → N4, puis N3),
 - Progression synchronisée entre appareils via un Gist GitHub privé (optionnel).
 - Fonctionne hors ligne une fois chargée ; installable sur l'écran d'accueil du téléphone.
 
-Le plan complet des leçons est dans [PROGRAMME.md](PROGRAMME.md).
+Contenu : N5 complet (40 leçons, `data/n5/`) et N4 complet (51 leçons, `data/n4/`). Le plan est dans [PROGRAMME.md](PROGRAMME.md).
 
 **Points clés** « い ou な ? Et quel passé ? » et « Les verbes : る・ます・て » (128 verbes : groupe, る ↔ ます, る / ます → て, て → る, た) : bulle-antisèche, défi éclair et questions surprises partout (y compris dans les tests). Les questions sont générées par `node tools/generer-adjectifs.mjs` et `node tools/generer-te.mjs` (à relancer après modification des listes), qui écrivent `data/focus/`.
 
-**Ma liste** : le ☆ à côté d'un mot ou d'une réponse le met dans une liste commune aux applis (page 📌, révision, export Anki). Réglages `autoNext` et `listeEnabled` dans `js/config.js`.
+**Ma liste** : le 📌 à côté d'un mot ou d'une réponse le met dans une liste commune aux applis (page 📌, révision, export Anki). Réglages `autoNext` et `listeEnabled` dans `js/config.js`.
 
 Le code (moteur commun aux applis grammaire, vocabulaire et kanji) est géré par l'agent central, dépôt [nihongo-central](https://github.com/Sapeuri2/nihongo-central) : voir [MOTEUR.md](MOTEUR.md). Ici, on ne modifie que le contenu (`data/`, générateurs, `PROGRAMME.md`).
 
@@ -29,7 +29,7 @@ python3 -m http.server 8000
 
 ## Ajouter du contenu
 
-1. Créer `data/n5/blocXX.json` sur le modèle de `data/n5/bloc01.json`.
+1. Créer `data/<niveau>/blocXX.json` (ex. `data/n4/bloc09.json`), avec `"level"`, sur le modèle des blocs existants.
 2. L'ajouter à la fin de la liste `blocks` dans `data/manifest.json`.
 3. Vérifier : `node tools/verifier.mjs`.
 

@@ -1,0 +1,755 @@
+{
+  "id": "n4-b18",
+  "level": "N4",
+  "title": "Limites, durée, cas, nommer, contrastes",
+  "lessons": [
+    {
+      "id": "n4-87",
+      "title": "まで・までに : jusqu'à, avant",
+      "formula": ["〜まで : jusqu'à (l'action dure jusque-là)", "〜までに : avant, au plus tard (action ponctuelle)", "Verbe (dictionnaire) + まで / までに"],
+      "sections": [
+        {
+          "h": "まで : jusqu'à",
+          "p": [
+            "L'action **continue** jusqu'à ce moment (ou ce lieu)."
+          ],
+          "ex": [
+            { "jp": "{五時|ごじ}まで{働|はたら}きます。", "fr": "Je travaille jusqu'à 17 h." },
+            { "jp": "{雨|あめ}がやむまで{待|ま}ちましょう。", "fr": "Attendons que la pluie s'arrête." },
+            { "jp": "{駅|えき}まで{歩|ある}きました。", "fr": "J'ai marché jusqu'à la gare." }
+          ]
+        },
+        {
+          "h": "までに : avant, au plus tard",
+          "p": [
+            "Une action **ponctuelle** qui doit être faite avant une limite."
+          ],
+          "ex": [
+            { "jp": "{五時|ごじ}までに{帰|かえ}ります。", "fr": "Je rentre avant 17 h." },
+            { "jp": "{金曜日|きんようび}までにレポートを{出|だ}してください。", "fr": "Rendez le rapport d'ici vendredi." },
+            { "jp": "{暗|くら}くなるまでに{家|いえ}に{着|つ}きたいです。", "fr": "Je voudrais arriver à la maison avant la nuit." }
+          ]
+        },
+        {
+          "h": "Astuce",
+          "p": [
+            "Verbe qui **dure** ({待|ま}つ, {働|はたら}く, {寝|ね}る, いる…) → まで. Action **d'un coup** ({出|だ}す, {帰|かえ}る, {終|お}わる, {着|つ}く…) → までに."
+          ]
+        }
+      ],
+      "pieges": [
+        "✗ {金曜日|きんようび}までレポートを{出|だ}す → までに (on le rend une fois, avant vendredi).",
+        "まで + forme du dictionnaire ({来|く}るまで)."
+      ],
+      "exercises": [
+        {
+          "id": "n4-87-e01", "type": "choice", "uses": [],
+          "jp": "{五時|ごじ}＿{働|はたら}きます。", "fr": "Je travaille jusqu'à 17 h.",
+          "choices": ["まで", "までに", "までで", "までを"], "a": 0,
+          "explain": "Travailler dure : まで."
+        },
+        {
+          "id": "n4-87-e02", "type": "choice", "uses": [],
+          "jp": "{金曜日|きんようび}＿レポートを{出|だ}してください。", "fr": "Rendez le rapport d'ici vendredi.",
+          "choices": ["までに", "まで", "までの", "までを"], "a": 0,
+          "explain": "Rendre = action ponctuelle avant une limite : までに."
+        },
+        {
+          "id": "n4-87-e03", "type": "choice", "uses": [],
+          "jp": "{雨|あめ}がやむ＿{待|ま}ちましょう。", "fr": "Attendons que la pluie s'arrête.",
+          "choices": ["まで", "までに", "までで", "までを"], "a": 0,
+          "explain": "Attendre dure : まで."
+        },
+        {
+          "id": "n4-87-e04", "type": "choice", "uses": ["n4-61"],
+          "q": "Que signifie : {十時|じゅうじ}までに{帰|かえ}ってきてください。",
+          "choices": ["Rentre avant 10 h (au plus tard).", "Reste dehors jusqu'à 10 h.", "Rentre à partir de 10 h.", "Rentre exactement à 10 h."], "a": 0,
+          "explain": "までに = au plus tard."
+        },
+        {
+          "id": "n4-87-e05", "type": "order", "uses": [],
+          "fr": "Attendons jusqu'à ce qu'il arrive.",
+          "tokens": ["{彼|かれ}", "が", "{来|く}る", "まで", "{待|ま}ちましょう"],
+          "explain": "Dictionnaire + まで."
+        },
+        {
+          "id": "n4-87-e06", "type": "choice", "uses": [],
+          "jp": "{暗|くら}くなる＿{家|いえ}に{着|つ}きたいです。", "fr": "Je voudrais arriver à la maison avant la nuit.",
+          "choices": ["までに", "まで", "までで", "までを"], "a": 0,
+          "explain": "Arriver = ponctuel : までに."
+        },
+        {
+          "id": "n4-87-e07", "type": "choice", "uses": [],
+          "q": "Une seule de ces phrases est correcte. Laquelle ?",
+          "choices": ["{明日|あした}までに{宿題|しゅくだい}を{終|お}わらせます。", "{明日|あした}まで{宿題|しゅくだい}を{終|お}わらせます。", "{明日|あした}までで{宿題|しゅくだい}を{終|お}わらせます。", "{明日|あした}をまでに{宿題|しゅくだい}を{終|お}わらせます。"], "a": 0,
+          "explain": "Finir = ponctuel : までに."
+        },
+        {
+          "id": "n4-87-e08", "type": "choice", "uses": [],
+          "jp": "{夏休|なつやす}みが{終|お}わる＿、{毎日|まいにち}プールに{行|い}きます。", "fr": "Jusqu'à la fin des vacances d'été, je vais à la piscine tous les jours.",
+          "choices": ["まで", "までに", "までで", "までを"], "a": 0,
+          "explain": "Une habitude qui dure jusqu'à la fin : まで."
+        },
+        {
+          "id": "n4-87-e09", "type": "order", "uses": [],
+          "fr": "Je dois finir ce travail avant demain.",
+          "tokens": ["この", "{仕事|しごと}", "は", "{明日|あした}", "までに", "{終|お}わらせなければなりません"],
+          "explain": "までに + action ponctuelle."
+        },
+        {
+          "id": "n4-87-e10", "type": "choice", "uses": [],
+          "q": "« Je reste au Japon jusqu'en mars. » Quelle phrase ?",
+          "choices": ["{三月|さんがつ}まで{日本|にほん}にいます。", "{三月|さんがつ}までに{日本|にほん}にいます。", "{三月|さんがつ}までで{日本|にほん}にいます。", "{三月|さんがつ}に{日本|にほん}までいます。"], "a": 0,
+          "explain": "いる (durée) : まで."
+        },
+        {
+          "id": "n4-87-e11", "type": "choice", "uses": ["n4-58"],
+          "jp": "{会議|かいぎ}が{始|はじ}まる＿{資料|しりょう}をコピーしておいてください。", "fr": "Faites les copies des documents avant le début de la réunion.",
+          "choices": ["までに", "まで", "までで", "までを"], "a": 0,
+          "explain": "Avant une limite : までに."
+        },
+        {
+          "id": "n4-87-e12", "type": "choice", "uses": [],
+          "q": "Que signifie : {駅|えき}まで{歩|ある}いて{十分|じゅっぷん}です。",
+          "choices": ["Jusqu'à la gare, c'est dix minutes à pied.", "Il faut arriver à la gare dans dix minutes.", "J'ai marché dix minutes après la gare.", "La gare est à dix kilomètres."], "a": 0,
+          "explain": "まで = jusqu'à (lieu)."
+        }
+      ]
+    },
+    {
+      "id": "n4-88",
+      "title": "{間|あいだ}・{間|あいだ}に : pendant, pendant que",
+      "formula": ["〜{間|あいだ} : pendant (toute la durée)", "〜{間|あいだ}に : pendant que (à un moment de la durée)", "Verbe (ている) / nom + の + {間|あいだ}"],
+      "sections": [
+        {
+          "h": "{間|あいだ} : toute la durée",
+          "p": [
+            "L'action principale **dure tout le temps** (souvent avec ずっと, 〜ていた). Deux personnes différentes sont possibles (contrairement à ながら)."
+          ],
+          "ex": [
+            { "jp": "{夏休|なつやす}みの{間|あいだ}、ずっと{国|くに}に{帰|かえ}っていました。", "fr": "Pendant toutes les vacances d'été, j'étais rentré dans mon pays." },
+            { "jp": "{母|はは}が{料理|りょうり}をしている{間|あいだ}、{私|わたし}はテレビを{見|み}ていました。", "fr": "Pendant que ma mère cuisinait, je regardais la télé." }
+          ]
+        },
+        {
+          "h": "{間|あいだ}に : à un moment pendant",
+          "p": [
+            "Une action **ponctuelle** qui se passe à un moment de cette période."
+          ],
+          "ex": [
+            { "jp": "{母|はは}が{寝|ね}ている{間|あいだ}に、ケーキを{作|つく}りました。", "fr": "Pendant que ma mère dormait, j'ai fait un gâteau." },
+            { "jp": "{留守|るす}の{間|あいだ}に、{泥棒|どろぼう}が{入|はい}りました。", "fr": "Pendant mon absence, un voleur est entré." },
+            { "jp": "{日本|にほん}にいる{間|あいだ}に、{富士山|ふじさん}に{登|のぼ}りたいです。", "fr": "Pendant que je suis au Japon, je veux escalader le mont Fuji." }
+          ]
+        }
+      ],
+      "pieges": [
+        "Nom + **の** + {間|あいだ} ({休|やす}みの{間|あいだ}).",
+        "{間|あいだ} (toute la durée) ≠ {間|あいだ}に (un moment dans la durée).",
+        "Deux personnes en même temps : 〜{間|あいだ} (pas ながら, leçon 69)."
+      ],
+      "exercises": [
+        {
+          "id": "n4-88-e01", "type": "choice", "uses": [],
+          "jp": "{夏休|なつやす}みの＿、ずっと{国|くに}に{帰|かえ}っていました。", "fr": "Pendant toutes les vacances d'été, j'étais rentré dans mon pays.",
+          "choices": ["{間|あいだ}", "{間|あいだ}に", "{間|あいだ}を", "{間|あいだ}が"], "a": 0,
+          "explain": "ずっと (toute la durée) : {間|あいだ}."
+        },
+        {
+          "id": "n4-88-e02", "type": "choice", "uses": [],
+          "jp": "{母|はは}が{寝|ね}ている＿、ケーキを{作|つく}りました。", "fr": "Pendant que ma mère dormait, j'ai fait un gâteau.",
+          "choices": ["{間|あいだ}に", "{間|あいだ}", "{間|あいだ}を", "{間|あいだ}で"], "a": 0,
+          "explain": "Faire un gâteau à un moment de la période : {間|あいだ}に."
+        },
+        {
+          "id": "n4-88-e03", "type": "choice", "uses": [],
+          "q": "Que signifie : {留守|るす}の{間|あいだ}に、{泥棒|どろぼう}が{入|はい}りました。",
+          "choices": ["Pendant mon absence, un voleur est entré.", "Un voleur est entré pendant que j'étais là.", "Un voleur est resté chez moi pendant toute mon absence.", "Avant mon départ, un voleur est entré."], "a": 0,
+          "explain": "{間|あいだ}に = à un moment pendant."
+        },
+        {
+          "id": "n4-88-e04", "type": "order", "uses": [],
+          "fr": "Pendant que je suis au Japon, je veux escalader le mont Fuji.",
+          "tokens": ["{日本|にほん}", "に", "いる", "{間|あいだ}に", "{富士山|ふじさん}", "に", "{登|のぼ}りたいです"],
+          "explain": "Verbe + {間|あいだ}に."
+        },
+        {
+          "id": "n4-88-e05", "type": "choice", "uses": ["n4-69"],
+          "q": "Deux personnes font deux choses en même temps. Quelle phrase ?",
+          "choices": ["{母|はは}が{料理|りょうり}をしている{間|あいだ}、{私|わたし}はテレビを{見|み}ていました。", "{母|はは}が{料理|りょうり}をしながら、{私|わたし}はテレビを{見|み}ていました。", "{母|はは}が{料理|りょうり}をする{間|あいだ}に、{私|わたし}はずっとテレビを{見|み}ていました。", "{母|はは}が{料理|りょうり}をしている{間|あいだ}が、{私|わたし}はテレビを{見|み}ていました。"], "a": 0,
+          "explain": "Deux personnes : {間|あいだ} (ながら demande une seule personne)."
+        },
+        {
+          "id": "n4-88-e06", "type": "choice", "uses": [],
+          "jp": "{授業|じゅぎょう}の＿、{寝|ね}てはいけません。", "fr": "Pendant le cours, il ne faut pas dormir.",
+          "choices": ["{間|あいだ}", "{間|あいだ}が", "{間|あいだ}を", "{間|あいだ}で"], "a": 0,
+          "explain": "Nom + の + {間|あいだ}."
+        },
+        {
+          "id": "n4-88-e07", "type": "choice", "uses": ["n4-57"],
+          "jp": "{赤|あか}ちゃんが{寝|ね}ている＿{洗濯|せんたく}をしてしまいましょう。", "fr": "Faisons la lessive pendant que le bébé dort.",
+          "choices": ["{間|あいだ}に", "{間|あいだ}", "{間|あいだ}を", "{間|あいだ}が"], "a": 0,
+          "explain": "Une tâche à faire pendant cette période : {間|あいだ}に."
+        },
+        {
+          "id": "n4-88-e08", "type": "choice", "uses": [],
+          "q": "Une seule de ces phrases est correcte. Laquelle ?",
+          "choices": ["{休|やす}みの{間|あいだ}に{本|ほん}を{三冊|さんさつ}{読|よ}みました。", "{休|やす}み{間|あいだ}に{本|ほん}を{三冊|さんさつ}{読|よ}みました。", "{休|やす}みな{間|あいだ}に{本|ほん}を{三冊|さんさつ}{読|よ}みました。", "{休|やす}みの{間|あいだ}を{本|ほん}を{三冊|さんさつ}{読|よ}みました。"], "a": 0,
+          "explain": "Nom + の + {間|あいだ}に."
+        },
+        {
+          "id": "n4-88-e09", "type": "order", "uses": [],
+          "fr": "Pendant les vacances, j'ai travaillé tout le temps.",
+          "tokens": ["{休|やす}み", "の", "{間|あいだ}", "ずっと", "{働|はたら}いていました"],
+          "explain": "Toute la durée : {間|あいだ} + ずっと."
+        },
+        {
+          "id": "n4-88-e10", "type": "choice", "uses": [],
+          "q": "« Pendant que je dormais, il a neigé. » Quelle phrase ?",
+          "choices": ["{寝|ね}ている{間|あいだ}に、{雪|ゆき}が{降|ふ}りました。", "{寝|ね}ている{間|あいだ}を、{雪|ゆき}が{降|ふ}りました。", "{寝|ね}ている{間|あいだ}で、{雪|ゆき}が{降|ふ}りました。", "{寝|ね}ているの{間|あいだ}に、{雪|ゆき}が{降|ふ}りました。"], "a": 0,
+          "explain": "Verbe (ている) + {間|あいだ}に."
+        },
+        {
+          "id": "n4-88-e11", "type": "choice", "uses": [],
+          "jp": "{電車|でんしゃ}を{待|ま}っている＿、{本|ほん}を{読|よ}んでいました。", "fr": "Pendant que j'attendais le train, je lisais un livre.",
+          "choices": ["{間|あいだ}", "{間|あいだ}が", "{間|あいだ}を", "{間|あいだ}で"], "a": 0,
+          "explain": "Lire tout le temps de l'attente : {間|あいだ}."
+        },
+        {
+          "id": "n4-88-e12", "type": "choice", "uses": [],
+          "q": "Que signifie : {学生|がくせい}の{間|あいだ}に、いろいろな{国|くに}へ{行|い}きたいです。",
+          "choices": ["Pendant mes années d'étudiant, je veux visiter beaucoup de pays.", "Entre deux étudiants, je veux voyager.", "Après mes études, je veux voyager.", "Je veux étudier dans plusieurs pays."], "a": 0,
+          "explain": "Nom + の + {間|あいだ}に."
+        }
+      ]
+    },
+    {
+      "id": "n4-89",
+      "title": "{場合|ばあい}は : en cas de, si jamais",
+      "formula": ["Verbe / adj. (forme neutre) + {場合|ばあい}は", "Nom + の + {場合|ばあい}は · adj. な + な + {場合|ばあい}は", "Style des consignes, règlements, annonces"],
+      "sections": [
+        {
+          "h": "Le sens",
+          "p": [
+            "〜{場合|ばあい}は = **en cas de**, si jamais. C'est le style des consignes et des annonces officielles."
+          ],
+          "ex": [
+            { "jp": "{雨|あめ}の{場合|ばあい}は、{試合|しあい}は{中止|ちゅうし}です。", "fr": "En cas de pluie, le match est annulé." },
+            { "jp": "{火事|かじ}の{場合|ばあい}は、エレベーターを{使|つか}わないでください。", "fr": "En cas d'incendie, n'utilisez pas l'ascenseur." },
+            { "jp": "{遅|おく}れる{場合|ばあい}は、{連絡|れんらく}してください。", "fr": "Si vous êtes en retard, prévenez-nous." }
+          ]
+        },
+        {
+          "h": "Fabriquer",
+          "p": [
+            "Verbe (dictionnaire, ない, た) + {場合|ばあい} ; adj. い + {場合|ばあい} ; adj. な + **な** + {場合|ばあい} ; nom + **の** + {場合|ばあい}.",
+            "Seulement pour un cas **qui peut arriver ou non** : ✗ {明日|あした}になった{場合|ばあい} (demain arrivera forcément)."
+          ],
+          "ex": [
+            { "jp": "{必要|ひつよう}な{場合|ばあい}は、{電話|でんわ}してください。", "fr": "Si nécessaire, appelez-moi." },
+            { "jp": "サイズが{合|あ}わなかった{場合|ばあい}は、{交換|こうかん}できます。", "fr": "Si la taille ne va pas, on peut l'échanger." }
+          ]
+        }
+      ],
+      "pieges": [
+        "Nom + **の** + {場合|ばあい} ; adj. な + **な** + {場合|ばあい}.",
+        "Pas pour ce qui arrivera sûrement."
+      ],
+      "exercises": [
+        {
+          "id": "n4-89-e01", "type": "choice", "uses": [],
+          "jp": "{雨|あめ}＿{場合|ばあい}は、{試合|しあい}は{中止|ちゅうし}です。", "fr": "En cas de pluie, le match est annulé.",
+          "choices": ["の", "な", "だ", "に"], "a": 0,
+          "explain": "Nom + の + {場合|ばあい}."
+        },
+        {
+          "id": "n4-89-e02", "type": "choice", "uses": [],
+          "jp": "{遅|おく}れる{場合|ばあい}＿、{連絡|れんらく}してください。", "fr": "Si vous êtes en retard, prévenez-nous.",
+          "choices": ["は", "が", "を", "で"], "a": 0,
+          "explain": "〜{場合|ばあい}は."
+        },
+        {
+          "id": "n4-89-e03", "type": "choice", "uses": [],
+          "q": "Que signifie : {火事|かじ}の{場合|ばあい}は、エレベーターを{使|つか}わないでください。",
+          "choices": ["En cas d'incendie, n'utilisez pas l'ascenseur.", "Pendant l'incendie, l'ascenseur a été utilisé.", "Après l'incendie, utilisez l'ascenseur.", "Il n'y a pas d'ascenseur en cas d'incendie."], "a": 0,
+          "explain": "{場合|ばあい}は = en cas de."
+        },
+        {
+          "id": "n4-89-e04", "type": "choice", "uses": [],
+          "jp": "{都合|つごう}が{悪|わる}い＿は、{言|い}ってください。", "fr": "Si ça ne vous arrange pas, dites-le.",
+          "choices": ["{場合|ばあい}", "{場合|ばあい}の", "{場合|ばあい}な", "{場合|ばあい}を"], "a": 0,
+          "explain": "Adj. い + {場合|ばあい}は."
+        },
+        {
+          "id": "n4-89-e05", "type": "order", "uses": [],
+          "fr": "Si vous perdez la carte, contactez-nous.",
+          "tokens": ["カード", "を", "なくした", "{場合|ばあい}は", "{連絡|れんらく}してください"],
+          "explain": "Verbe au passé + {場合|ばあい}は."
+        },
+        {
+          "id": "n4-89-e06", "type": "choice", "uses": [],
+          "jp": "{必要|ひつよう}＿{場合|ばあい}は、{電話|でんわ}してください。", "fr": "Si nécessaire, appelez-moi.",
+          "choices": ["な", "の", "だ", "に"], "a": 0,
+          "explain": "Adj. な + な + {場合|ばあい}."
+        },
+        {
+          "id": "n4-89-e07", "type": "choice", "uses": [],
+          "q": "Une seule de ces phrases est naturelle. Laquelle ?",
+          "choices": ["{地震|じしん}の{場合|ばあい}は、{机|つくえ}の{下|した}に{入|はい}ってください。", "{明日|あした}になった{場合|ばあい}は、{学校|がっこう}に{行|い}きます。", "{地震|じしん}な{場合|ばあい}は、{机|つくえ}の{下|した}に{入|はい}ってください。", "{地震|じしん}だ{場合|ばあい}は、{机|つくえ}の{下|した}に{入|はい}ってください。"], "a": 0,
+          "explain": "Nom + の + {場合|ばあい}, pour un cas qui peut arriver ou non."
+        },
+        {
+          "id": "n4-89-e08", "type": "choice", "uses": [],
+          "q": "Laquelle ressemble à une consigne officielle ?",
+          "choices": ["{雨|あめ}の{場合|ばあい}は、{中止|ちゅうし}します。", "{雨|あめ}だったら、やめようか。", "{雨|あめ}なら、やめたほうがいいよ。", "{雨|あめ}が{降|ふ}ったら、{家|いえ}にいる。"], "a": 0,
+          "explain": "{場合|ばあい}は : style des consignes."
+        },
+        {
+          "id": "n4-89-e09", "type": "order", "uses": ["n4-87"],
+          "fr": "En cas d'absence, prévenez avant 9 h.",
+          "tokens": ["{休|やす}む", "{場合|ばあい}は", "{九時|くじ}", "までに", "{連絡|れんらく}してください"],
+          "explain": "{場合|ばあい}は ; までに = avant."
+        },
+        {
+          "id": "n4-89-e10", "type": "choice", "uses": [],
+          "jp": "サイズが{合|あ}わなかった＿は、{交換|こうかん}できます。", "fr": "Si la taille ne va pas, on peut l'échanger.",
+          "choices": ["{場合|ばあい}", "{場所|ばしょ}", "{予定|よてい}", "{理由|りゆう}"], "a": 0,
+          "explain": "{場合|ばあい}は = si jamais."
+        },
+        {
+          "id": "n4-89-e11", "type": "choice", "uses": [],
+          "q": "Que signifie : {電車|でんしゃ}が{止|と}まった{場合|ばあい}は、バスを{使|つか}ってください。",
+          "choices": ["Si le train est arrêté, prenez le bus.", "Le train s'est arrêté, alors j'ai pris le bus.", "Quand le train s'arrête, le bus part.", "Prenez le train plutôt que le bus."], "a": 0,
+          "explain": "{場合|ばあい}は = en cas de."
+        },
+        {
+          "id": "n4-89-e12", "type": "choice", "uses": [],
+          "jp": "お{金|かね}が{足|た}りない＿は、カードで{払|はら}えます。", "fr": "Si l'argent ne suffit pas, vous pouvez payer par carte.",
+          "choices": ["{場合|ばあい}", "{場合|ばあい}の", "{場合|ばあい}な", "{場合|ばあい}を"], "a": 0,
+          "explain": "ない + {場合|ばあい}は."
+        }
+      ]
+    },
+    {
+      "id": "n4-90",
+      "title": "という : qui s'appelle, le fait que",
+      "formula": ["Nom + という + nom : qui s'appelle, un certain", "Phrase + という + nom : la nouvelle que, le fait que", "〜というのは / 〜とはどういう{意味|いみ}ですか", "Familier : 〜って"],
+      "sections": [
+        {
+          "h": "Nommer",
+          "ex": [
+            { "jp": "{田中|たなか}という{人|ひと}から{電話|でんわ}がありました。", "fr": "Un certain M. Tanaka a appelé." },
+            { "jp": "「さくら」という{店|みせ}を{知|し}っていますか。", "fr": "Tu connais un restaurant qui s'appelle « Sakura » ?" },
+            { "jp": "これは{何|なん}という{花|はな}ですか。", "fr": "Comment s'appelle cette fleur ?" }
+          ]
+        },
+        {
+          "h": "Le contenu d'une nouvelle",
+          "p": [
+            "Phrase complète + という + nom ({話|はなし}, ニュース, {意味|いみ}…) = « la nouvelle que… », « le fait que… »."
+          ],
+          "ex": [
+            { "jp": "{彼|かれ}が{結婚|けっこん}するというニュースを{聞|き}きました。", "fr": "J'ai appris la nouvelle de son mariage." },
+            { "jp": "{明日|あした}{試験|しけん}があるという{話|はなし}は{本当|ほんとう}ですか。", "fr": "C'est vrai qu'il y a un examen demain ?" }
+          ]
+        },
+        {
+          "h": "Le sens d'un mot",
+          "ex": [
+            { "jp": "「{留守|るす}」というのはどういう{意味|いみ}ですか。", "fr": "Que veut dire « rusu » ?" },
+            { "jp": "「{留守|るす}」は{家|いえ}にいないという{意味|いみ}です。", "fr": "« Rusu » veut dire « ne pas être à la maison »." }
+          ]
+        },
+        {
+          "h": "À l'oral : って",
+          "p": [
+            "{田中|たなか}って{人|ひと} (un certain Tanaka) ; {明日|あした}{休|やす}みだって (il paraît que c'est fermé demain)."
+          ]
+        }
+      ],
+      "pieges": [
+        "{何|なん}という = quel nom.",
+        "という se place devant un nom (という{人|ひと}, という{話|はなし})."
+      ],
+      "exercises": [
+        {
+          "id": "n4-90-e01", "type": "choice", "uses": [],
+          "jp": "{田中|たなか}＿{人|ひと}から{電話|でんわ}がありました。", "fr": "Un certain M. Tanaka a appelé.",
+          "choices": ["という", "といって", "とは", "といい"], "a": 0,
+          "explain": "Nom + という + nom."
+        },
+        {
+          "id": "n4-90-e02", "type": "choice", "uses": [],
+          "q": "Que signifie : これは{何|なん}という{花|はな}ですか。",
+          "choices": ["Comment s'appelle cette fleur ?", "Que dit cette fleur ?", "Pourquoi cette fleur ?", "Combien coûte cette fleur ?"], "a": 0,
+          "explain": "{何|なん}という = quel nom."
+        },
+        {
+          "id": "n4-90-e03", "type": "choice", "uses": [],
+          "jp": "{彼|かれ}が{会社|かいしゃ}をやめる＿ニュースを{聞|き}きました。", "fr": "J'ai appris la nouvelle qu'il quitte l'entreprise.",
+          "choices": ["という", "といって", "とは", "ともいう"], "a": 0,
+          "explain": "Phrase + という + nom."
+        },
+        {
+          "id": "n4-90-e04", "type": "choice", "uses": [],
+          "jp": "「{留守|るす}」＿のは、どういう{意味|いみ}ですか。", "fr": "Que veut dire « rusu » ?",
+          "choices": ["という", "といって", "とは", "と"], "a": 0,
+          "explain": "〜というのは = ce qu'on appelle…"
+        },
+        {
+          "id": "n4-90-e05", "type": "order", "uses": [],
+          "fr": "Tu connais un restaurant qui s'appelle « Sakura » ?",
+          "tokens": ["「さくら」", "という", "{店|みせ}", "を", "{知|し}っていますか"],
+          "explain": "Nom + という + nom."
+        },
+        {
+          "id": "n4-90-e06", "type": "choice", "uses": [],
+          "q": "Que signifie : 「{留守|るす}」は{家|いえ}にいないという{意味|いみ}です。",
+          "choices": ["« Rusu » veut dire « ne pas être à la maison ».", "« Rusu » est une maison vide à vendre.", "On dit qu'il n'est pas à la maison.", "Personne ne s'appelle Rusu."], "a": 0,
+          "explain": "〜という{意味|いみ} = ça veut dire…"
+        },
+        {
+          "id": "n4-90-e07", "type": "choice", "uses": [],
+          "q": "Style familier de : {田中|たなか}という{人|ひと}",
+          "choices": ["{田中|たなか}って{人|ひと}", "{田中|たなか}とって{人|ひと}", "{田中|たなか}というって{人|ひと}", "{田中|たなか}とう{人|ひと}"], "a": 0,
+          "explain": "という → って."
+        },
+        {
+          "id": "n4-90-e08", "type": "choice", "uses": [],
+          "jp": "{明日|あした}{試験|しけん}がある＿{話|はなし}は{本当|ほんとう}ですか。", "fr": "C'est vrai qu'il y a un examen demain ?",
+          "choices": ["という", "といって", "とは", "ともいう"], "a": 0,
+          "explain": "Phrase + という + {話|はなし}."
+        },
+        {
+          "id": "n4-90-e09", "type": "order", "uses": [],
+          "fr": "J'ai lu un livre qui s'appelle « Kokoro ».",
+          "tokens": ["「こころ」", "という", "{本|ほん}", "を", "{読|よ}みました"],
+          "explain": "Nom + という + nom."
+        },
+        {
+          "id": "n4-90-e10", "type": "choice", "uses": [],
+          "q": "Une seule de ces phrases est correcte. Laquelle ?",
+          "choices": ["{山田|やまだ}という{先生|せんせい}を{知|し}っていますか。", "{山田|やまだ}というの{先生|せんせい}を{知|し}っていますか。", "{山田|やまだ}といって{先生|せんせい}を{知|し}っていますか。", "{山田|やまだ}といいます{先生|せんせい}を{知|し}っていますか。"], "a": 0,
+          "explain": "Nom + という + nom (rien entre les deux)."
+        },
+        {
+          "id": "n4-90-e11", "type": "choice", "uses": [],
+          "jp": "「ありがとう」はフランス{語|ご}で{何|なん}と＿か。", "fr": "Comment dit-on « arigatō » en français ?",
+          "choices": ["{言|い}います", "{言|い}いの", "{言|い}って", "{言|い}え"], "a": 0,
+          "explain": "{何|なん}と{言|い}いますか = comment dit-on ?"
+        },
+        {
+          "id": "n4-90-e12", "type": "choice", "uses": [],
+          "q": "Que signifie : {鈴木|すずき}さんは{明日|あした}{休|やす}みだって。",
+          "choices": ["Il paraît que M. Suzuki est absent demain.", "M. Suzuki veut être absent demain.", "M. Suzuki était absent hier.", "M. Suzuki, tu es absent demain ?"], "a": 0,
+          "explain": "〜って (fin de phrase) = il paraît que."
+        }
+      ]
+    },
+    {
+      "id": "n4-91",
+      "title": "Révision des contrastes : は/が, に/で, たら/ば/と/なら",
+      "formula": ["は : thème, contraste · が : sujet nouveau, mis en avant", "に : où l'on est, où l'on va, moment · で : où l'action se passe, moyen", "たら (tout) · ば (condition) · と (automatique) · なら (conseil, avant)"],
+      "sections": [
+        {
+          "h": "は ou が",
+          "p": [
+            "**は** : ce dont on parle (déjà connu), ou un contraste. **が** : une info nouvelle ; le sujet d'un mot interrogatif ({誰|だれ}が) ; le sujet dans une proposition qui dépend d'un nom (relative, とき, たら) ; avec {好|す}き, {上手|じょうず}, ほしい, ある, いる, わかる, できる."
+          ],
+          "ex": [
+            { "jp": "{誰|だれ}が{来|き}ましたか。— {田中|たなか}さんが{来|き}ました。", "fr": "Qui est venu ? — C'est M. Tanaka." },
+            { "jp": "これは{私|わたし}が{作|つく}ったケーキです。", "fr": "C'est le gâteau que j'ai fait." },
+            { "jp": "{肉|にく}は{食|た}べますが、{魚|さかな}は{食|た}べません。", "fr": "La viande, j'en mange, mais le poisson, non." }
+          ]
+        },
+        {
+          "h": "に ou で",
+          "p": [
+            "**に** : là où l'on **est** (ある, いる, {住|す}む), où l'on va, un moment. **で** : là où l'on **fait** quelque chose, le moyen."
+          ],
+          "ex": [
+            { "jp": "{東京|とうきょう}に{住|す}んでいます。", "fr": "J'habite à Tokyo." },
+            { "jp": "{東京|とうきょう}の{会社|かいしゃ}で{働|はたら}いています。", "fr": "Je travaille dans une entreprise de Tokyo." },
+            { "jp": "{部屋|へや}にいます。/ {部屋|へや}で{勉強|べんきょう}します。", "fr": "Je suis dans ma chambre. / J'étudie dans ma chambre." }
+          ]
+        },
+        {
+          "h": "Les quatre conditions",
+          "grid": {
+            "head": ["", "quand ?", "après ?"],
+            "rows": [
+              ["たら", "une fois que / si (le plus souple)", "tout est possible"],
+              ["ば", "condition : il suffit de", "pas de demande après une action"],
+              ["と", "conséquence automatique", "jamais de demande, d'envie, d'invitation"],
+              ["なら", "reprendre un sujet, conseiller ; avant", "conseil, demande"]
+            ]
+          }
+        }
+      ],
+      "pieges": [
+        "{住|す}む : **に** ; {働|はたら}く : **で**.",
+        "Mot interrogatif sujet : が ({誰|だれ}が, jamais {誰|だれ}は).",
+        "Dans une relative, le sujet prend が ({私|わたし}が{作|つく}ったケーキ)."
+      ],
+      "exercises": [
+        {
+          "id": "n4-91-e01", "type": "choice", "uses": [],
+          "jp": "{誰|だれ}＿{窓|まど}を{割|わ}ったんですか。", "fr": "Qui a cassé la vitre ?",
+          "choices": ["が", "は", "を", "に"], "a": 0,
+          "explain": "Mot interrogatif sujet : が."
+        },
+        {
+          "id": "n4-91-e02", "type": "choice", "uses": [],
+          "jp": "{東京|とうきょう}＿{住|す}んでいます。", "fr": "J'habite à Tokyo.",
+          "choices": ["に", "で", "を", "へ"], "a": 0,
+          "explain": "{住|す}む : に."
+        },
+        {
+          "id": "n4-91-e03", "type": "choice", "uses": [],
+          "jp": "{東京|とうきょう}の{会社|かいしゃ}＿{働|はたら}いています。", "fr": "Je travaille dans une entreprise de Tokyo.",
+          "choices": ["で", "に", "を", "へ"], "a": 0,
+          "explain": "Lieu de l'action : で."
+        },
+        {
+          "id": "n4-91-e04", "type": "choice", "uses": [],
+          "jp": "これは{母|はは}＿{作|つく}ったケーキです。", "fr": "C'est le gâteau que ma mère a fait.",
+          "choices": ["が", "は", "を", "で"], "a": 0,
+          "explain": "Sujet dans une relative : が."
+        },
+        {
+          "id": "n4-91-e05", "type": "choice", "uses": [],
+          "jp": "{私|わたし}は{肉|にく}は{食|た}べますが、{魚|さかな}＿{食|た}べません。", "fr": "La viande, j'en mange, mais le poisson, non.",
+          "choices": ["は", "が", "に", "で"], "a": 0,
+          "explain": "Contraste : は… は."
+        },
+        {
+          "id": "n4-91-e06", "type": "choice", "uses": ["n4-47", "n4-48", "n4-49"],
+          "q": "Une seule de ces phrases est naturelle. Laquelle ?",
+          "choices": ["{駅|えき}に{着|つ}いたら、{電話|でんわ}してください。", "{駅|えき}に{着|つ}くと、{電話|でんわ}してください。", "{駅|えき}に{着|つ}けば、{電話|でんわ}してください。", "{駅|えき}に{着|つ}きたら、{電話|でんわ}してください。"], "a": 0,
+          "explain": "Une fois que + demande : たら."
+        },
+        {
+          "id": "n4-91-e07", "type": "choice", "uses": ["n4-50"],
+          "q": "Une seule de ces phrases est naturelle. Laquelle ?",
+          "choices": ["{北海道|ほっかいどう}へ{行|い}くなら、{冬|ふゆ}がいいですよ。", "{北海道|ほっかいどう}へ{行|い}くと、{冬|ふゆ}がいいですよ。", "{北海道|ほっかいどう}へ{行|い}けば、{冬|ふゆ}がいいですよ。", "{北海道|ほっかいどう}へ{行|い}っても、{冬|ふゆ}がいいですよ。"], "a": 0,
+          "explain": "Conseil sur le sujet de l'autre : なら."
+        },
+        {
+          "id": "n4-91-e08", "type": "choice", "uses": ["n4-49"],
+          "jp": "この{道|みち}をまっすぐ{行|い}く＿、{右|みぎ}に{郵便局|ゆうびんきょく}があります。", "fr": "Si vous allez tout droit, la poste est sur la droite.",
+          "choices": ["と", "たら", "ても", "のに"], "a": 0,
+          "explain": "Indication de chemin : と."
+        },
+        {
+          "id": "n4-91-e09", "type": "choice", "uses": [],
+          "jp": "あそこに{猫|ねこ}＿います。", "fr": "Il y a un chat là-bas.",
+          "choices": ["が", "を", "で", "と"], "a": 0,
+          "explain": "Existence (いる) : が."
+        },
+        {
+          "id": "n4-91-e10", "type": "order", "uses": [],
+          "fr": "Mon grand frère habite à Osaka et travaille dans une banque.",
+          "tokens": ["{兄|あに}", "は", "{大阪|おおさか}", "に", "{住|す}んで", "{銀行|ぎんこう}", "で", "{働|はたら}いています"],
+          "explain": "{住|す}む に ; {働|はたら}く で."
+        },
+        {
+          "id": "n4-91-e11", "type": "choice", "uses": [],
+          "q": "Pourquoi dit-on 「{私|わたし}が{作|つく}ったケーキ」 et pas 「{私|わたし}は{作|つく}ったケーキ」 ?",
+          "choices": ["Dans une proposition relative, le sujet prend が.", "Parce que は est impoli.", "Parce que が marque l'objet.", "Les deux sont corrects."], "a": 0,
+          "explain": "Relative : が."
+        },
+        {
+          "id": "n4-91-e12", "type": "choice", "uses": ["n4-49"],
+          "q": "Après laquelle ne peut-on JAMAIS mettre 〜てください ?",
+          "choices": ["と", "たら", "なら", "ば (avec un état)"], "a": 0,
+          "explain": "と : seulement une conséquence automatique."
+        }
+      ]
+    }
+  ],
+  "test": [
+    {
+      "id": "n4-b18-t01", "type": "choice", "uses": ["n4-87"],
+      "jp": "{来週|らいしゅう}の{月曜日|げつようび}＿レポートを{出|だ}してください。", "fr": "Rendez le rapport d'ici lundi prochain.",
+      "choices": ["までに", "まで", "までの", "までを"], "a": 0,
+      "explain": "Action ponctuelle avant une limite : までに."
+    },
+    {
+      "id": "n4-b18-t02", "type": "choice", "uses": ["n4-87"],
+      "jp": "{雨|あめ}がやむ＿、ここで{待|ま}ちましょう。", "fr": "Attendons ici que la pluie s'arrête.",
+      "choices": ["まで", "までに", "までで", "までを"], "a": 0,
+      "explain": "Attendre dure : まで."
+    },
+    {
+      "id": "n4-b18-t03", "type": "choice", "uses": ["n4-88"],
+      "jp": "{両親|りょうしん}が{旅行|りょこう}している＿、{犬|いぬ}の{世話|せわ}をしました。", "fr": "Pendant que mes parents étaient en voyage, je me suis occupé du chien.",
+      "choices": ["{間|あいだ}", "{間|あいだ}が", "{間|あいだ}を", "{間|あいだ}で"], "a": 0,
+      "explain": "Toute la durée : {間|あいだ}."
+    },
+    {
+      "id": "n4-b18-t04", "type": "choice", "uses": ["n4-88"],
+      "jp": "{日本|にほん}にいる＿、{京都|きょうと}に{行|い}きたいです。", "fr": "Pendant que je suis au Japon, je veux aller à Kyoto.",
+      "choices": ["{間|あいだ}に", "{間|あいだ}", "{間|あいだ}を", "{間|あいだ}が"], "a": 0,
+      "explain": "À un moment de la période : {間|あいだ}に."
+    },
+    {
+      "id": "n4-b18-t05", "type": "choice", "uses": ["n4-89"],
+      "jp": "{雨|あめ}＿{場合|ばあい}は、{運動会|うんどうかい}は{来週|らいしゅう}になります。", "fr": "En cas de pluie, la fête sportive est reportée à la semaine prochaine.",
+      "choices": ["の", "な", "だ", "で"], "a": 0,
+      "explain": "Nom + の + {場合|ばあい}."
+    },
+    {
+      "id": "n4-b18-t06", "type": "choice", "uses": ["n4-90"],
+      "q": "Que signifie : 「{佐藤|さとう}」という{人|ひと}を{知|し}っていますか。",
+      "choices": ["Tu connais quelqu'un qui s'appelle Satō ?", "Satō te connaît ?", "Que dit Satō ?", "Où habite Satō ?"], "a": 0,
+      "explain": "Nom + という + nom."
+    },
+    {
+      "id": "n4-b18-t07", "type": "choice", "uses": ["n4-91"],
+      "jp": "{誰|だれ}＿この{絵|え}を{描|か}いたんですか。", "fr": "Qui a peint ce tableau ?",
+      "choices": ["が", "は", "を", "に"], "a": 0,
+      "explain": "Mot interrogatif sujet : が."
+    },
+    {
+      "id": "n4-b18-t08", "type": "order", "uses": ["n4-87"],
+      "fr": "Je dois rendre mon rapport avant vendredi.",
+      "tokens": ["{金曜日|きんようび}", "までに", "レポート", "を", "{出|だ}さなければなりません"],
+      "alt": [["レポート", "を", "{金曜日|きんようび}", "までに", "{出|だ}さなければなりません"]],
+      "explain": "までに + action ponctuelle."
+    },
+    {
+      "id": "n4-b18-t09", "type": "choice", "uses": ["n4-89"],
+      "q": "Une seule de ces phrases est correcte. Laquelle ?",
+      "choices": ["{具合|ぐあい}が{悪|わる}い{場合|ばあい}は、{休|やす}んでください。", "{具合|ぐあい}が{悪|わる}いの{場合|ばあい}は、{休|やす}んでください。", "{具合|ぐあい}が{悪|わる}いな{場合|ばあい}は、{休|やす}んでください。", "{具合|ぐあい}が{悪|わる}かった{場合|ばあい}を、{休|やす}んでください。"], "a": 0,
+      "explain": "Adj. い + {場合|ばあい}は."
+    },
+    {
+      "id": "n4-b18-t10", "type": "choice", "uses": ["n4-90"],
+      "jp": "{彼|かれ}が{入院|にゅういん}した＿{話|はなし}を{聞|き}きました。", "fr": "J'ai appris qu'il avait été hospitalisé.",
+      "choices": ["という", "といって", "とは", "ともいう"], "a": 0,
+      "explain": "Phrase + という + {話|はなし}."
+    },
+    {
+      "id": "n4-b18-t11", "type": "choice", "uses": ["n4-91"],
+      "jp": "{図書館|としょかん}＿{本|ほん}を{読|よ}みます。", "fr": "Je lis à la bibliothèque.",
+      "choices": ["で", "に", "を", "へ"], "a": 0,
+      "explain": "Lieu de l'action : で."
+    },
+    {
+      "id": "n4-b18-t12", "type": "choice", "uses": ["n4-88"],
+      "q": "Que signifie : {子|こ}どもが{寝|ね}ている{間|あいだ}に、{掃除|そうじ}をしました。",
+      "choices": ["Pendant que l'enfant dormait, j'ai fait le ménage.", "J'ai fait le ménage avant que l'enfant dorme.", "L'enfant a fait le ménage en dormant.", "L'enfant a dormi pendant tout le ménage."], "a": 0,
+      "explain": "{間|あいだ}に = à un moment pendant."
+    },
+    {
+      "id": "n4-b18-t13", "type": "choice", "uses": ["n4-91"],
+      "jp": "{春|はる}になる＿、{花|はな}が{咲|さ}きます。", "fr": "Quand vient le printemps, les fleurs éclosent.",
+      "choices": ["と", "たら", "ても", "のに"], "a": 0,
+      "explain": "Conséquence naturelle : と."
+    },
+    {
+      "id": "n4-b18-t14", "type": "order", "uses": ["n4-90"],
+      "fr": "Que veut dire ce mot ?",
+      "tokens": ["この", "{言葉|ことば}", "は", "どういう", "{意味|いみ}", "ですか"],
+      "explain": "どういう{意味|いみ}ですか = que veut dire… ?"
+    },
+    {
+      "id": "n4-b18-t15", "type": "choice", "uses": ["n4-87"],
+      "q": "« Le dimanche, je dors jusqu'à 10 h. » Quelle phrase ?",
+      "choices": ["{日曜日|にちようび}は{十時|じゅうじ}まで{寝|ね}ています。", "{日曜日|にちようび}は{十時|じゅうじ}までに{寝|ね}ています。", "{日曜日|にちようび}は{十時|じゅうじ}までで{寝|ね}ています。", "{日曜日|にちようび}は{十時|じゅうじ}に{寝|ね}るまでいます。"], "a": 0,
+      "explain": "Dormir dure : まで."
+    }
+  ],
+  "examTest": [
+    {
+      "id": "n4-x05-01", "type": "choice", "uses": ["n4-82", "n4-87", "n4-76"],
+      "q": "Le professeur a dit : 「レポートは{金曜日|きんようび}までに{出|だ}しなさい」. Comment le rapporter ?",
+      "choices": ["{先生|せんせい}にレポートを{金曜日|きんようび}までに{出|だ}すように{言|い}われました。", "{先生|せんせい}にレポートを{金曜日|きんようび}まで{出|だ}すように{言|い}われました。", "{先生|せんせい}がレポートを{金曜日|きんようび}までに{出|だ}すように{言|い}われました。", "{先生|せんせい}にレポートを{金曜日|きんようび}までに{出|だ}しなさいように{言|い}われました。"], "a": 0,
+      "explain": "ように{言|い}われる ; rendre = までに."
+    },
+    {
+      "id": "n4-x05-02", "type": "choice", "uses": ["n4-89", "n4-85", "n4-61"],
+      "jp": "{雨|あめ}が{降|ふ}る{場合|ばあい}は、{傘|かさ}を{持|も}って＿ほうがいいですよ。", "fr": "S'il risque de pleuvoir, tu ferais mieux d'emporter un parapluie.",
+      "choices": ["いった", "いきた", "くった", "いかった"], "a": 0,
+      "explain": "{持|も}っていく → {持|も}っていった + ほうがいい."
+    },
+    {
+      "id": "n4-x05-03", "type": "choice", "uses": ["n4-84"],
+      "q": "Une seule de ces phrases est correcte. Laquelle ?",
+      "choices": ["{日本語|にほんご}を{話|はな}すのは{楽|たの}しいです。", "{日本語|にほんご}を{話|はな}すは{楽|たの}しいです。", "{日本語|にほんご}を{話|はな}すさは{楽|たの}しいです。", "{日本語|にほんご}が{話|はな}すのは{楽|たの}しいです。"], "a": 0,
+      "explain": "Verbe + のは + adjectif."
+    },
+    {
+      "id": "n4-x05-04", "type": "choice", "uses": ["n4-85", "n4-73"],
+      "jp": "もっと{早|はや}く{家|いえ}を{出|で}れ＿、{遅刻|ちこく}しなかったのに。", "fr": "Si j'étais parti plus tôt, je n'aurais pas été en retard.",
+      "choices": ["ば", "ても", "て", "ばの"], "a": 0,
+      "explain": "{出|で}る → {出|で}れば ; regret avec のに."
+    },
+    {
+      "id": "n4-x05-05", "type": "order", "uses": ["n4-83"],
+      "fr": "Je voudrais que tu ne le dises à personne.",
+      "tokens": ["この", "こと", "は", "{誰|だれ}にも", "{言|い}わないで", "ほしい"],
+      "explain": "ないでほしい."
+    },
+    {
+      "id": "n4-x05-06", "type": "choice", "uses": ["n4-88"],
+      "jp": "{子|こ}どもが{寝|ね}ている＿、{静|しず}かにしてください。", "fr": "Tant que l'enfant dort, restez silencieux.",
+      "choices": ["{間|あいだ}は", "{間|あいだ}に", "{間|あいだ}を", "{間|あいだ}が"], "a": 0,
+      "explain": "Toute la durée : {間|あいだ}(は)."
+    },
+    {
+      "id": "n4-x05-07", "type": "choice", "uses": ["n4-90"],
+      "q": "Que signifie : 「{禁煙|きんえん}」というのは、たばこを{吸|す}ってはいけないという{意味|いみ}です。",
+      "choices": ["« Kin'en » veut dire qu'il est interdit de fumer.", "« Kin'en » veut dire qu'on peut fumer.", "Il paraît qu'on peut fumer ici.", "On fume beaucoup ici."], "a": 0,
+      "explain": "〜というのは… という{意味|いみ}です."
+    },
+    {
+      "id": "n4-x05-08", "type": "choice", "uses": ["n4-50", "n4-86"],
+      "jp": "{熱|ねつ}がある＿、{無理|むり}に{来|こ}なくてもいいですよ。", "fr": "Si tu as de la fièvre, pas besoin de te forcer à venir.",
+      "choices": ["なら", "と", "ても", "ば"], "a": 0,
+      "explain": "Conseil sur la situation de l'autre : なら."
+    },
+    {
+      "id": "n4-x05-09", "type": "choice", "uses": ["n4-86"],
+      "q": "Laquelle veut dire « Tu n'es pas obligé de tout lire » ?",
+      "choices": ["{全部|ぜんぶ}{読|よ}まなくてもいいです。", "{全部|ぜんぶ}{読|よ}まなければなりません。", "{全部|ぜんぶ}{読|よ}んではいけません。", "{全部|ぜんぶ}{読|よ}めばよかったです。"], "a": 0,
+      "explain": "なくてもいい = pas besoin."
+    },
+    {
+      "id": "n4-x05-10", "type": "choice", "uses": ["n4-82"],
+      "jp": "{友|とも}だちに{引|ひ}っ{越|こ}しを{手伝|てつだ}ってくれる＿{頼|たの}みました。", "fr": "J'ai demandé à un ami de m'aider à déménager.",
+      "choices": ["ように", "ために", "ような", "ようで"], "a": 0,
+      "explain": "〜ように{頼|たの}む."
+    },
+    {
+      "id": "n4-x05-11", "type": "choice", "uses": ["n4-85"],
+      "q": "Ton ami ne sait pas quoi offrir à sa mère. Quel conseil ?",
+      "choices": ["{花|はな}をあげたらどう？", "{花|はな}をあげればよかった。", "{花|はな}をあげてほしい。", "{花|はな}をあげるように{言|い}われた。"], "a": 0,
+      "explain": "Suggestion : たらどう？"
+    },
+    {
+      "id": "n4-x05-12", "type": "order", "uses": ["n4-87"],
+      "fr": "Rentrez avant qu'il fasse nuit.",
+      "tokens": ["{暗|くら}く", "なる", "までに", "{帰|かえ}ってください"],
+      "explain": "Avant une limite : までに."
+    },
+    {
+      "id": "n4-x05-13", "type": "choice", "uses": ["n4-77"],
+      "jp": "この{薬|くすり}は{一日|いちにち}に{三回|さんかい}{飲|の}む＿になっています。", "fr": "Ce médicament se prend trois fois par jour (c'est la règle).",
+      "choices": ["こと", "の", "もの", "ところ"], "a": 0,
+      "explain": "Règle : ことになっている."
+    },
+    {
+      "id": "n4-x05-14", "type": "choice", "uses": ["n4-88"],
+      "q": "Une seule de ces phrases est naturelle. Laquelle ?",
+      "choices": ["{夏休|なつやす}みの{間|あいだ}に、{運転免許|うんてんめんきょ}を{取|と}りました。", "{夏休|なつやす}み{間|あいだ}に、{運転免許|うんてんめんきょ}を{取|と}りました。", "{夏休|なつやす}みな{間|あいだ}に、{運転免許|うんてんめんきょ}を{取|と}りました。", "{夏休|なつやす}みの{間|あいだ}を、{運転免許|うんてんめんきょ}を{取|と}りました。"], "a": 0,
+      "explain": "Nom + の + {間|あいだ}に + action ponctuelle."
+    },
+    {
+      "id": "n4-x05-15", "type": "choice", "uses": ["n4-84"],
+      "jp": "{彼女|かのじょ}の{強|つよ}＿にびっくりしました。", "fr": "Sa force m'a surpris.",
+      "choices": ["さ", "い", "く", "かさ"], "a": 0,
+      "explain": "{強|つよ}い → {強|つよ}さ."
+    }
+  ]
+}

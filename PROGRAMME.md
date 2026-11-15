@@ -1,7 +1,7 @@
 # Programme (speed run N5 → N4)
 
 Ordre prévu des leçons. Les points rares ou facultatifs sont laissés de côté, les petits points voisins sont regroupés.
-5 leçons = 1 bloc + 1 test · 4 blocs (20 leçons) = 1 grand examen.
+5 leçons = 1 bloc + 1 test (6 pour le bloc 9) · 2 blocs = 1 examen intermédiaire · 4 blocs = 1 grand examen.
 ✅ = disponible dans l'appli.
 
 ## N5
@@ -68,79 +68,88 @@ Ordre prévu des leçons. Les points rares ou facultatifs sont laissés de côt�
 
 ## N4
 
-**Bloc 9**
-41. Forme potentielle
-42. ことができる
-43. つもり
-44. Forme volitive (〜おう) + と思っている
-45. ようにする / ようになる
+Le N4 peut être commencé sans finir le N5 (carte « Commencer le N4 » sur l'accueil). La leçon 41 rappelle les 5 formes du verbe sur lesquelles tout le N4 s'appuie.
 
-**Bloc 10**
-46. たら
-47. ば
-48. と (conséquence automatique)
-49. なら
-50. ても (même si)
+**Bloc 9** ✅ — Pouvoir, avoir l'intention, changer
+41. Rappel : les 5 formes du verbe (passerelle vers le N4)
+42. La forme potentielle : pouvoir, savoir faire
+43. ことができる・できる
+44. つもり : avoir l'intention de
+45. La forme volitive (〜おう) et 〜ようと思っている
+46. ようにする・ようになる
 
-**Bloc 11**
-51. Passif
-52. Causatif
-53. Causatif-passif
-54. あげる / くれる / もらう
-55. てあげる / てくれる / てもらう
+**Bloc 10** ✅ — Les conditions : たら, ば, と, なら, ても
+47. たら : si, quand, une fois que
+48. ば : si (condition)
+49. と : quand / si (conséquence automatique)
+50. なら : si c'est le cas, s'il s'agit de
+51. ても : même si
 
-**Bloc 12**
-56. てしまう
-57. ておく
-58. てみる
-59. てある
-60. ていく / てくる
+→ **Examen intermédiaire** (leçons 41–51) ✅
 
-→ **Grand examen 3** (leçons 41–60)
+**Bloc 11** ✅ — Passif, causatif, donner et recevoir
+52. Le passif : subir une action
+53. Le causatif : faire faire, laisser faire
+54. Le causatif-passif : être obligé de
+55. あげる・くれる・もらう : donner et recevoir
+56. てあげる・てくれる・てもらう : rendre service
 
-**Bloc 13**
-61. そうだ (on dirait)
-62. そうだ (il paraît)
-63. ようだ / みたい
-64. らしい
-65. かもしれない
+**Bloc 12** ✅ — Nuances avec て : しまう, おく, みる, ある, いく / くる
+57. てしまう : finir complètement, malheureusement
+58. ておく : faire à l'avance, laisser tel quel
+59. てみる : essayer (pour voir)
+60. てある : c'est fait (et ça reste)
+61. ていく・てくる : aller et venir, changer
 
-**Bloc 14**
-66. はずだ
-67. ところ (るところ, ているところ, たところ), たばかり
-68. ながら
-69. すぎる
-70. やすい / にくい
+→ **Grand examen 3** (leçons 41–61) ✅
 
-**Bloc 15**
-71. し (énumérer des raisons)
-72. のに
-73. ために / ように (but)
-74. かどうか, questions dans une phrase
-75. Impératif, interdiction な, なさい
+**Bloc 13** ✅ — Apparence, ouï-dire, supposition
+62. そうだ (1) : on dirait que (apparence)
+63. そうだ (2) : il paraît que (ouï-dire)
+64. ようだ・みたい : il semble que, comme
+65. らしい : il paraît, typique de
+66. かもしれない : peut-être
 
-**Bloc 16**
-76. ことにする / ことになる
-77. ないで / ずに (sans faire)
-78. Keigo : verbes honorifiques
-79. Keigo : verbes de modestie
-80. お〜になる / お〜する
+**Bloc 14** ✅ — Certitude, moment, manière, excès
+67. はずだ : normalement, ça doit être
+68. ところ・たばかり : sur le point de, en train de, venir de
+69. ながら : en faisant (deux actions en même temps)
+70. すぎる : trop
+71. やすい・にくい : facile à, difficile à
 
-→ **Grand examen 4** (leçons 61–80)
+→ **Examen intermédiaire** (leçons 62–71) ✅
 
-**Bloc 17**
-81. ように言う / 頼む
-82. てほしい
-83. の / こと (nominaliser), さ
-84. ばよかった, たらどうですか
-85. てもかまわない / なくてもいい
+**Bloc 15** ✅ — Raisons, contraste, but, questions, ordres
+72. し : et en plus (plusieurs raisons)
+73. のに : alors que, pourtant
+74. ために・ように : pour, afin que
+75. Questions dans une phrase : か・かどうか
+76. Impératif, interdiction (な), なさい
 
-**Bloc 18**
-86. までに / まで
-87. 間 / 間に
-88. 場合は
-89. という
-90. Révision des contrastes (は/が, に/で, たら/ば/と/なら)
+**Bloc 16** ✅ — Décider, sans faire, keigo
+77. ことにする・ことになる : décider, être décidé
+78. ないで・ずに : sans faire, au lieu de
+79. Keigo (1) : les verbes honorifiques (尊敬語)
+80. Keigo (2) : les verbes de modestie (謙譲語)
+81. お〜になる・お〜する : le keigo régulier
+
+→ **Grand examen 4** (leçons 62–81) ✅
+
+**Bloc 17** ✅ — Demander, souhaiter, conseiller, permettre
+82. ように言う・頼む : dire de, demander de
+83. てほしい : je veux que (quelqu'un fasse)
+84. の・こと : transformer un verbe en nom ; 〜さ
+85. ばよかった, たらどうですか, たほうがいい
+86. てもかまわない・なくてもいい : permis, pas besoin
+
+**Bloc 18** ✅ — Limites, durée, cas, nommer, contrastes
+87. まで・までに : jusqu'à, avant
+88. 間・間に : pendant, pendant que
+89. 場合は : en cas de, si jamais
+90. という : qui s'appelle, le fait que
+91. Révision des contrastes : は/が, に/で, たら/ば/と/なら
+
+→ **Examen intermédiaire** (leçons 82–91) ✅
 
 ## N3
 

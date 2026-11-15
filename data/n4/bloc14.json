@@ -157,13 +157,13 @@
         {
           "id": "n4-68-e01", "type": "choice", "uses": [],
           "jp": "A：もう{晩|ばん}ごはんを{食|た}べましたか。B：いいえ、これから{食|た}べる＿です。", "fr": "A : Tu as déjà dîné ? B : Non, je vais justement manger.",
-          "choices": ["ところ", "ばかり", "ところに", "ところで"], "a": 0,
+          "choices": ["ところ", "ところな", "ところに", "ところで"], "a": 0,
           "explain": "Sur le point de : dictionnaire + ところ."
         },
         {
           "id": "n4-68-e02", "type": "choice", "uses": [],
           "jp": "{今|いま}、{宿題|しゅくだい}をしている＿です。あとで{電話|でんわ}します。", "fr": "Je suis en train de faire mes devoirs. Je t'appelle plus tard.",
-          "choices": ["ところ", "ばかり", "ところを", "ところが"], "a": 0,
+          "choices": ["ところ", "ところな", "ところを", "ところが"], "a": 0,
           "explain": "En train de : ている + ところ."
         },
         {
@@ -669,7 +669,7 @@
     {
       "id": "n4-x03-04", "type": "choice", "uses": ["n4-68"],
       "jp": "A：もしもし、{今|いま}どこ？B：ごめん、{今|いま}{家|いえ}を{出|で}る＿。", "fr": "A : Allô, tu es où ? B : Désolé, je sors tout juste de chez moi.",
-      "choices": ["ところ", "ばかり", "ところに", "ところが"], "a": 0,
+      "choices": ["ところ", "ところな", "ところに", "ところが"], "a": 0,
       "explain": "Sur le point de : dictionnaire + ところ."
     },
     {
