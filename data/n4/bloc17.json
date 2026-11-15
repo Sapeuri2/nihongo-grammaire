@@ -1,0 +1,675 @@
+{
+  "id": "n4-b17",
+  "level": "N4",
+  "title": "Demander, souhaiter, conseiller, permettre",
+  "lessons": [
+    {
+      "id": "n4-82",
+      "title": "ように{言|い}う・{頼|たの}む : dire de, demander de",
+      "formula": ["Dictionnaire / ない + ように{言|い}う : dire de (rapporter une consigne)", "〜ように{頼|たの}む / {伝|つた}える / {注意|ちゅうい}する", "La personne à qui on le dit prend に", "〜ますように : vœu"],
+      "sections": [
+        {
+          "h": "Rapporter une consigne",
+          "p": [
+            "Pour rapporter une demande ou un ordre : forme du dictionnaire (ou ない) + **ように{言|い}う**."
+          ],
+          "ex": [
+            { "jp": "{先生|せんせい}は{学生|がくせい}に{静|しず}かにするように{言|い}いました。", "fr": "Le professeur a dit aux élèves de se taire." },
+            { "jp": "{母|はは}に{早|はや}く{帰|かえ}るように{言|い}われました。", "fr": "Ma mère m'a dit de rentrer tôt." },
+            { "jp": "{医者|いしゃ}にお{酒|さけ}を{飲|の}まないように{言|い}われました。", "fr": "Le médecin m'a dit de ne pas boire d'alcool." }
+          ]
+        },
+        {
+          "h": "Demander, transmettre, mettre en garde",
+          "ex": [
+            { "jp": "{友|とも}だちに{手伝|てつだ}ってくれるように{頼|たの}みました。", "fr": "J'ai demandé à un ami de m'aider." },
+            { "jp": "{田中|たなか}さんに{電話|でんわ}するように{伝|つた}えてください。", "fr": "Dites à M. Tanaka de m'appeler." },
+            { "jp": "{遅|おく}れないように{注意|ちゅうい}されました。", "fr": "On m'a averti de ne pas être en retard." }
+          ]
+        },
+        {
+          "h": "Un vœu : 〜ますように",
+          "p": [
+            "Seul en fin de phrase, 〜ますように exprime un **vœu** (souvent au sanctuaire)."
+          ],
+          "ex": [
+            { "jp": "{合格|ごうかく}しますように。", "fr": "Pourvu que je réussisse l'examen !" }
+          ]
+        }
+      ],
+      "pieges": [
+        "Devant ように : forme du dictionnaire ou ない (pas 〜てください).",
+        "Celui à qui on demande prend に : {学生|がくせい}**に**〜ように{言|い}う."
+      ],
+      "exercises": [
+        {
+          "id": "n4-82-e01", "type": "choice", "uses": [],
+          "jp": "{先生|せんせい}は{学生|がくせい}に{静|しず}かにする＿{言|い}いました。", "fr": "Le professeur a dit aux élèves de se taire.",
+          "choices": ["ように", "ために", "ような", "ようで"], "a": 0,
+          "explain": "Rapporter une consigne : ように{言|い}う."
+        },
+        {
+          "id": "n4-82-e02", "type": "choice", "uses": [],
+          "jp": "{医者|いしゃ}にお{酒|さけ}を{飲|の}まない＿{言|い}われました。", "fr": "Le médecin m'a dit de ne pas boire d'alcool.",
+          "choices": ["ように", "ために", "ような", "ようで"], "a": 0,
+          "explain": "ない + ように{言|い}われる."
+        },
+        {
+          "id": "n4-82-e03", "type": "choice", "uses": ["n4-52"],
+          "q": "Que signifie : {母|はは}に{早|はや}く{帰|かえ}るように{言|い}われました。",
+          "choices": ["Ma mère m'a dit de rentrer tôt.", "J'ai dit à ma mère de rentrer tôt.", "Ma mère est rentrée tôt.", "Ma mère m'a dit qu'elle rentrerait tôt."], "a": 0,
+          "explain": "ように{言|い}われる = on m'a dit de."
+        },
+        {
+          "id": "n4-82-e04", "type": "order", "uses": ["n4-56"],
+          "fr": "J'ai demandé à un ami de m'aider.",
+          "tokens": ["{友|とも}だち", "に", "{手伝|てつだ}ってくれる", "ように", "{頼|たの}みました"],
+          "explain": "〜ように{頼|たの}む."
+        },
+        {
+          "id": "n4-82-e05", "type": "choice", "uses": [],
+          "jp": "{田中|たなか}さんに、{明日|あした}{電話|でんわ}する＿{伝|つた}えてください。", "fr": "Dites à M. Tanaka de m'appeler demain.",
+          "choices": ["ように", "ために", "ような", "ようで"], "a": 0,
+          "explain": "〜ように{伝|つた}える."
+        },
+        {
+          "id": "n4-82-e06", "type": "choice", "uses": [],
+          "q": "Une seule de ces phrases est correcte. Laquelle ?",
+          "choices": ["{部長|ぶちょう}に{資料|しりょう}を{作|つく}るように{言|い}われました。", "{部長|ぶちょう}に{資料|しりょう}を{作|つく}ってくださいように{言|い}われました。", "{部長|ぶちょう}に{資料|しりょう}を{作|つく}りますように{言|い}われました。", "{部長|ぶちょう}が{資料|しりょう}を{作|つく}るように{言|い}われました。"], "a": 0,
+          "explain": "Dictionnaire + ように ; celui qui dit (au passif) prend に."
+        },
+        {
+          "id": "n4-82-e07", "type": "choice", "uses": [],
+          "q": "Au sanctuaire, tu fais un vœu pour réussir l'examen. Que dis-tu ?",
+          "choices": ["{合格|ごうかく}しますように。", "{合格|ごうかく}しましょう。", "{合格|ごうかく}しなさい。", "{合格|ごうかく}するな。"], "a": 0,
+          "explain": "Vœu : 〜ますように."
+        },
+        {
+          "id": "n4-82-e08", "type": "choice", "uses": [],
+          "jp": "{遅|おく}れない＿{注意|ちゅうい}されました。", "fr": "On m'a averti de ne pas être en retard.",
+          "choices": ["ように", "ために", "ような", "ようで"], "a": 0,
+          "explain": "ない + ように{注意|ちゅうい}する."
+        },
+        {
+          "id": "n4-82-e09", "type": "order", "uses": [],
+          "fr": "Le professeur a dit aux élèves de lire le manuel.",
+          "tokens": ["{先生|せんせい}", "は", "{学生|がくせい}", "に", "{教科書|きょうかしょ}", "を", "{読|よ}む", "ように", "{言|い}いました"],
+          "alt": [["{先生|せんせい}", "は", "{教科書|きょうかしょ}", "を", "{読|よ}む", "ように", "{学生|がくせい}", "に", "{言|い}いました"]],
+          "explain": "Personne + に + 〜ように{言|い}う."
+        },
+        {
+          "id": "n4-82-e10", "type": "choice", "uses": ["n4-52"],
+          "q": "Ton chef t'a dit : 「{明日|あした}は{早|はや}く{来|き}てください。」 Comment le rapporter ?",
+          "choices": ["{部長|ぶちょう}に{明日|あした}{早|はや}く{来|く}るように{言|い}われました。", "{部長|ぶちょう}に{明日|あした}{早|はや}く{来|き}てくださいように{言|い}われました。", "{部長|ぶちょう}を{明日|あした}{早|はや}く{来|く}るように{言|い}いました。", "{部長|ぶちょう}が{明日|あした}{早|はや}く{来|く}るように{言|い}われました。"], "a": 0,
+          "explain": "Dictionnaire + ように ; {部長|ぶちょう}に + passif."
+        },
+        {
+          "id": "n4-82-e11", "type": "choice", "uses": [],
+          "jp": "{友|とも}だちに{本|ほん}を{返|かえ}してくれる＿{頼|たの}みました。", "fr": "J'ai demandé à un ami de me rendre mon livre.",
+          "choices": ["ように", "ために", "ような", "ようで"], "a": 0,
+          "explain": "〜てくれるように{頼|たの}む."
+        },
+        {
+          "id": "n4-82-e12", "type": "choice", "uses": [],
+          "q": "Que signifie : {彼|かれ}に{来|こ}ないように{言|い}ってください。",
+          "choices": ["Dites-lui de ne pas venir.", "Dites-lui de venir.", "Il dit qu'il ne viendra pas.", "Ne lui dites rien."], "a": 0,
+          "explain": "ない + ように{言|い}う = dire de ne pas."
+        }
+      ]
+    },
+    {
+      "id": "n4-83",
+      "title": "てほしい : je veux que (quelqu'un fasse)",
+      "formula": ["Personne + に + verbe て + ほしい : je veux que…", "ないでほしい : je voudrais que tu ne… pas", "≠ たい (moi-même) · ≠ nom + がほしい (un objet)"],
+      "sections": [
+        {
+          "h": "Le sens",
+          "p": [
+            "〜てほしい = je voudrais que **quelqu'un d'autre** fasse quelque chose. La personne prend に ; une chose prend が."
+          ],
+          "ex": [
+            { "jp": "{母|はは}に{元気|げんき}でいてほしいです。", "fr": "Je voudrais que ma mère reste en bonne santé." },
+            { "jp": "{友|とも}だちにもっと{早|はや}く{来|き}てほしかったです。", "fr": "J'aurais voulu que mon ami vienne plus tôt." },
+            { "jp": "{雨|あめ}が{早|はや}くやんでほしいです。", "fr": "J'aimerais que la pluie s'arrête vite." }
+          ]
+        },
+        {
+          "h": "ないでほしい",
+          "ex": [
+            { "jp": "{部屋|へや}でたばこを{吸|す}わないでほしいです。", "fr": "Je voudrais qu'on ne fume pas dans la chambre." },
+            { "jp": "{心配|しんぱい}しないでほしい。", "fr": "Je ne veux pas que tu t'inquiètes." }
+          ]
+        },
+        {
+          "h": "たい, ほしい, てほしい",
+          "grid": {
+            "head": ["", "qui ?"],
+            "rows": [
+              ["{行|い}きたい", "moi, je veux y aller"],
+              ["{車|くるま}がほしい", "je veux un objet"],
+              ["{行|い}ってほしい", "je veux qu'un autre y aille"]
+            ]
+          }
+        }
+      ],
+      "pieges": [
+        "La personne prend に : {彼|かれ}**に**{来|き}てほしい.",
+        "Avec un supérieur, c'est trop direct : on dit 〜ていただきたいんですが."
+      ],
+      "exercises": [
+        {
+          "id": "n4-83-e01", "type": "choice", "uses": [],
+          "jp": "{友|とも}だちにもっと{早|はや}く＿ほしかったです。", "fr": "J'aurais voulu que mon ami vienne plus tôt.",
+          "choices": ["{来|き}て", "{来|く}る", "{来|き}た", "{来|く}れ"], "a": 0,
+          "explain": "Forme て + ほしい."
+        },
+        {
+          "id": "n4-83-e02", "type": "choice", "uses": [],
+          "jp": "{誰|だれ}か＿{手伝|てつだ}ってほしいです。", "fr": "J'aimerais que quelqu'un m'aide.",
+          "choices": ["に", "が", "を", "で"], "a": 0,
+          "explain": "La personne qui doit agir prend に."
+        },
+        {
+          "id": "n4-83-e03", "type": "choice", "uses": [],
+          "q": "Que signifie : {部屋|へや}でたばこを{吸|す}わないでほしいです。",
+          "choices": ["Je voudrais qu'on ne fume pas dans la chambre.", "Je voudrais fumer dans la chambre.", "Je ne veux pas de cigarettes.", "On ne fume jamais dans la chambre."], "a": 0,
+          "explain": "ないでほしい = je voudrais qu'on ne… pas."
+        },
+        {
+          "id": "n4-83-e04", "type": "choice", "uses": [],
+          "q": "« Je veux que tu viennes. » Quelle phrase ?",
+          "choices": ["{来|き}てほしい。", "{来|き}たい。", "{来|く}るのがほしい。", "{来|こ}られたい。"], "a": 0,
+          "explain": "Quelqu'un d'autre : てほしい. (たい = moi-même.)"
+        },
+        {
+          "id": "n4-83-e05", "type": "order", "uses": [],
+          "fr": "Je voudrais que ma mère reste en bonne santé.",
+          "tokens": ["{母|はは}", "に", "{元気|げんき}で", "いて", "ほしいです"],
+          "explain": "Personne + に + て + ほしい."
+        },
+        {
+          "id": "n4-83-e06", "type": "choice", "uses": [],
+          "jp": "{雨|あめ}が{早|はや}く＿ほしいです。", "fr": "J'aimerais que la pluie s'arrête vite.",
+          "choices": ["やんで", "やむ", "やんだ", "やめて"], "a": 0,
+          "explain": "Une chose (が) + forme て + ほしい. やむ = s'arrêter (pluie)."
+        },
+        {
+          "id": "n4-83-e07", "type": "choice", "uses": [],
+          "q": "Une seule de ces phrases est correcte. Laquelle ?",
+          "choices": ["{彼|かれ}にもっと{勉強|べんきょう}してほしいです。", "{彼|かれ}にもっと{勉強|べんきょう}してがほしいです。", "{彼|かれ}にもっと{勉強|べんきょう}したいです。", "{彼|かれ}にもっと{勉強|べんきょう}するほしいです。"], "a": 0,
+          "explain": "Personne + に + て + ほしい."
+        },
+        {
+          "id": "n4-83-e08", "type": "choice", "uses": [],
+          "jp": "{心配|しんぱい}し＿ほしい。{大丈夫|だいじょうぶ}だから。", "fr": "Ne t'inquiète pas (je ne veux pas). Ça va aller.",
+          "choices": ["ないで", "なくて", "ずに", "なく"], "a": 0,
+          "explain": "ないでほしい."
+        },
+        {
+          "id": "n4-83-e09", "type": "choice", "uses": ["n4-56"],
+          "q": "Tu demandes poliment à ton chef de relire ton document. Que dis-tu ?",
+          "choices": ["この{資料|しりょう}を{読|よ}んでいただきたいんですが…", "この{資料|しりょう}を{読|よ}んでほしい。", "この{資料|しりょう}を{読|よ}みたいです。", "この{資料|しりょう}を{読|よ}め。"], "a": 0,
+          "explain": "Avec un supérieur : 〜ていただきたい."
+        },
+        {
+          "id": "n4-83-e10", "type": "order", "uses": [],
+          "fr": "Je voudrais que tu n'oublies pas ça.",
+          "tokens": ["この", "こと", "を", "{忘|わす}れないで", "ほしい"],
+          "explain": "ないでほしい."
+        },
+        {
+          "id": "n4-83-e11", "type": "choice", "uses": [],
+          "jp": "{子|こ}どもには{自由|じゆう}に{育|そだ}って＿。", "fr": "J'aimerais que mes enfants grandissent librement.",
+          "choices": ["ほしいです", "たいです", "ほしくです", "ほしいだ"], "a": 0,
+          "explain": "Forme て + ほしいです."
+        },
+        {
+          "id": "n4-83-e12", "type": "choice", "uses": [],
+          "q": "Laquelle veut dire « Je veux une nouvelle voiture » ?",
+          "choices": ["{新|あたら}しい{車|くるま}がほしいです。", "{新|あたら}しい{車|くるま}を{買|か}ってほしいです。", "{新|あたら}しい{車|くるま}になってほしいです。", "{新|あたら}しい{車|くるま}がほしがっています。"], "a": 0,
+          "explain": "Un objet : nom + がほしい. ({買|か}ってほしい = je veux qu'on m'achète.)"
+        }
+      ]
+    },
+    {
+      "id": "n4-84",
+      "title": "の・こと : transformer un verbe en nom ; 〜さ",
+      "formula": ["Verbe / adj. + の / こと : l'action de…", "の : avec les sens ({見|み}る, {聞|き}こえる), {待|ま}つ, {好|す}き…", "こと : avant です, avec できる, {伝|つた}える, {約束|やくそく}する", "Adj. + さ : nom de qualité ({高|たか}さ)"],
+      "sections": [
+        {
+          "h": "Faire d'une action un nom",
+          "p": [
+            "On colle の ou こと après une forme neutre pour en faire un nom."
+          ],
+          "ex": [
+            { "jp": "{泳|およ}ぐのが{好|す}きです。", "fr": "J'aime nager." },
+            { "jp": "{料理|りょうり}を{作|つく}るのは{楽|たの}しいです。", "fr": "Faire la cuisine, c'est amusant." },
+            { "jp": "{私|わたし}の{趣味|しゅみ}は{写真|しゃしん}を{撮|と}ることです。", "fr": "Mon passe-temps, c'est la photo." },
+            { "jp": "{彼|かれ}が{来|く}るのを{待|ま}っています。", "fr": "J'attends qu'il arrive." }
+          ]
+        },
+        {
+          "h": "の ou こと ?",
+          "p": [
+            "**の** obligatoire avec ce qu'on perçoit ({子|こ}どもが{歌|うた}うのが{聞|き}こえる) et avec {待|ま}つ, {手伝|てつだ}う.",
+            "**こと** obligatoire avant です ({趣味|しゅみ}は〜ことです), dans ことができる / ことがある, avec {伝|つた}える, {約束|やくそく}する.",
+            "Avec {好|す}き, {上手|じょうず}, {楽|たの}しい… les deux vont souvent, の est plus courant à l'oral."
+          ]
+        },
+        {
+          "h": "〜さ : la qualité",
+          "p": [
+            "Adj. い ou な + さ = nom de qualité : {高|たか}い → {高|たか}さ (la hauteur), {大切|たいせつ} → {大切|たいせつ}さ. いい → **よさ**."
+          ],
+          "ex": [
+            { "jp": "この{山|やま}の{高|たか}さは{三千|さんぜん}メートルです。", "fr": "Cette montagne fait 3 000 mètres de haut." },
+            { "jp": "{健康|けんこう}の{大切|たいせつ}さがわかりました。", "fr": "J'ai compris l'importance de la santé." }
+          ]
+        }
+      ],
+      "pieges": [
+        "{趣味|しゅみ}は〜**こと**です (pas のです).",
+        "Avec {見|み}る / {聞|き}こえる : の (pas こと).",
+        "いい → よさ."
+      ],
+      "exercises": [
+        {
+          "id": "n4-84-e01", "type": "choice", "uses": [],
+          "jp": "{私|わたし}は{泳|およ}ぐ＿が{好|す}きです。", "fr": "J'aime nager.",
+          "choices": ["の", "もの", "ところ", "ため"], "a": 0,
+          "explain": "Verbe + の + が{好|す}き."
+        },
+        {
+          "id": "n4-84-e02", "type": "choice", "uses": [],
+          "jp": "{私|わたし}の{趣味|しゅみ}は{写真|しゃしん}を{撮|と}る＿です。", "fr": "Mon passe-temps, c'est la photo.",
+          "choices": ["こと", "の", "もの", "ところ"], "a": 0,
+          "explain": "Avant です : こと."
+        },
+        {
+          "id": "n4-84-e03", "type": "choice", "uses": [],
+          "jp": "{子|こ}どもが{歌|うた}っている＿が{聞|き}こえます。", "fr": "On entend des enfants chanter.",
+          "choices": ["の", "こと", "もの", "ところ"], "a": 0,
+          "explain": "Perception ({聞|き}こえる) : の."
+        },
+        {
+          "id": "n4-84-e04", "type": "choice", "uses": [],
+          "q": "Que signifie : {料理|りょうり}を{作|つく}るのは{楽|たの}しいです。",
+          "choices": ["Faire la cuisine, c'est amusant.", "La cuisine est délicieuse.", "Je veux faire la cuisine.", "Je ne sais pas cuisiner."], "a": 0,
+          "explain": "Verbe + のは = le fait de…"
+        },
+        {
+          "id": "n4-84-e05", "type": "choice", "uses": [],
+          "q": "Nom de qualité de {高|たか}い ?",
+          "choices": ["{高|たか}さ", "{高|たか}いさ", "{高|たか}くさ", "{高|たか}かさ"], "a": 0,
+          "explain": "Adj. い sans い + さ."
+        },
+        {
+          "id": "n4-84-e06", "type": "order", "uses": [],
+          "fr": "J'attends qu'il arrive.",
+          "tokens": ["{彼|かれ}", "が", "{来|く}る", "の", "を", "{待|ま}っています"],
+          "explain": "Avec {待|ま}つ : の."
+        },
+        {
+          "id": "n4-84-e07", "type": "choice", "uses": ["n4-43"],
+          "q": "Une seule de ces phrases est correcte. Laquelle ?",
+          "choices": ["{日本語|にほんご}を{話|はな}すことができます。", "{日本語|にほんご}を{話|はな}すのができます。", "{日本語|にほんご}を{話|はな}すことをできます。", "{日本語|にほんご}を{話|はな}すさができます。"], "a": 0,
+          "explain": "ことができる."
+        },
+        {
+          "id": "n4-84-e08", "type": "choice", "uses": [],
+          "jp": "この{川|かわ}の{長|なが}＿はどのくらいですか。", "fr": "Quelle est la longueur de cette rivière ?",
+          "choices": ["さ", "い", "く", "さい"], "a": 0,
+          "explain": "{長|なが}い → {長|なが}さ."
+        },
+        {
+          "id": "n4-84-e09", "type": "choice", "uses": [],
+          "jp": "{明日|あした}{休|やす}む＿を{部長|ぶちょう}に{伝|つた}えてください。", "fr": "Dites au chef que je serai absent demain.",
+          "choices": ["こと", "もの", "ところ", "ため"], "a": 0,
+          "explain": "Avec {伝|つた}える : こと."
+        },
+        {
+          "id": "n4-84-e10", "type": "choice", "uses": [],
+          "q": "Nom de qualité de いい ?",
+          "choices": ["よさ", "いいさ", "いさ", "よくさ"], "a": 0,
+          "explain": "いい → よさ."
+        },
+        {
+          "id": "n4-84-e11", "type": "order", "uses": [],
+          "fr": "Mon passe-temps, c'est de lire des mangas.",
+          "tokens": ["{私|わたし}", "の", "{趣味|しゅみ}", "は", "{漫画|まんが}", "を", "{読|よ}む", "こと", "です"],
+          "explain": "〜ことです."
+        },
+        {
+          "id": "n4-84-e12", "type": "choice", "uses": [],
+          "jp": "{健康|けんこう}の{大切|たいせつ}＿がよくわかりました。", "fr": "J'ai bien compris l'importance de la santé.",
+          "choices": ["さ", "なさ", "にさ", "いさ"], "a": 0,
+          "explain": "Adj. な + さ."
+        }
+      ]
+    },
+    {
+      "id": "n4-85",
+      "title": "ばよかった, たらどうですか, たほうがいい",
+      "formula": ["〜ばよかった : j'aurais dû (regret)", "〜なければよかった : je n'aurais pas dû", "〜たらどうですか : et si tu… ? (suggestion)", "〜たほうがいい / 〜ないほうがいい : tu ferais mieux de (ne pas)"],
+      "sections": [
+        {
+          "h": "Regretter : ばよかった",
+          "p": [
+            "Forme ば + よかった = « ça aurait été bien de… » : **regret** sur ce qu'on n'a pas fait."
+          ],
+          "ex": [
+            { "jp": "もっと{勉強|べんきょう}すればよかった。", "fr": "J'aurais dû étudier davantage." },
+            { "jp": "{傘|かさ}を{持|も}ってくればよかったです。", "fr": "J'aurais dû prendre un parapluie." },
+            { "jp": "あんなことを{言|い}わなければよかった。", "fr": "Je n'aurais pas dû dire ça." }
+          ]
+        },
+        {
+          "h": "Suggérer : たらどうですか",
+          "ex": [
+            { "jp": "{少|すこ}し{休|やす}んだらどうですか。", "fr": "Et si tu te reposais un peu ?" },
+            { "jp": "{医者|いしゃ}に{行|い}ったらどう？", "fr": "Tu devrais peut-être aller chez le médecin ?" }
+          ]
+        },
+        {
+          "h": "Conseiller : たほうがいい",
+          "p": [
+            "Conseil plus net : **forme た** + ほうがいい ; au négatif : **ない** + ほうがいい."
+          ],
+          "ex": [
+            { "jp": "{早|はや}く{寝|ね}たほうがいいですよ。", "fr": "Tu ferais mieux de te coucher tôt." },
+            { "jp": "あまり{飲|の}まないほうがいいです。", "fr": "Tu ferais mieux de ne pas trop boire." }
+          ]
+        }
+      ],
+      "pieges": [
+        "Négatif : ないほうがいい (pas なかったほうがいい).",
+        "ばよかった = regret sur le passé ; たらどうですか = suggestion pour maintenant."
+      ],
+      "exercises": [
+        {
+          "id": "n4-85-e01", "type": "choice", "uses": ["n4-48"],
+          "jp": "テストが{難|むずか}しかった。もっと{勉強|べんきょう}＿よかった。", "fr": "Le contrôle était dur. J'aurais dû étudier davantage.",
+          "choices": ["すれば", "するば", "しれば", "せば"], "a": 0,
+          "explain": "Regret : する → すれば + よかった."
+        },
+        {
+          "id": "n4-85-e02", "type": "choice", "uses": ["n4-61"],
+          "jp": "{雨|あめ}だ。{傘|かさ}を{持|も}ってくれ＿よかった。", "fr": "Il pleut. J'aurais dû prendre un parapluie.",
+          "choices": ["ば", "ばの", "ても", "て"], "a": 0,
+          "explain": "{持|も}ってくる → {持|も}ってくれば + よかった."
+        },
+        {
+          "id": "n4-85-e03", "type": "choice", "uses": [],
+          "q": "Que signifie : あんなことを{言|い}わなければよかった。",
+          "choices": ["Je n'aurais pas dû dire ça.", "J'aurais dû le dire.", "Il ne faut pas dire ça.", "Je n'ai rien dit."], "a": 0,
+          "explain": "なければよかった = je n'aurais pas dû."
+        },
+        {
+          "id": "n4-85-e04", "type": "choice", "uses": ["n4-50"],
+          "jp": "{疲|つか}れているなら、{少|すこ}し{休|やす}んだら＿ですか。", "fr": "Si tu es fatigué, et si tu te reposais un peu ?",
+          "choices": ["どう", "なに", "どこ", "だれ"], "a": 0,
+          "explain": "Suggestion : たらどうですか."
+        },
+        {
+          "id": "n4-85-e05", "type": "choice", "uses": [],
+          "jp": "{熱|ねつ}があるなら、{早|はや}く{寝|ね}た＿がいいですよ。", "fr": "Si tu as de la fièvre, tu ferais mieux de te coucher tôt.",
+          "choices": ["ほう", "もの", "こと", "ところ"], "a": 0,
+          "explain": "Conseil : たほうがいい."
+        },
+        {
+          "id": "n4-85-e06", "type": "choice", "uses": [],
+          "q": "Une seule de ces phrases est correcte. Laquelle ?",
+          "choices": ["あまりお{酒|さけ}を{飲|の}まないほうがいいですよ。", "あまりお{酒|さけ}を{飲|の}まなかったほうがいいですよ。", "あまりお{酒|さけ}を{飲|の}まないのほうがいいですよ。", "あまりお{酒|さけ}を{飲|の}みないほうがいいですよ。"], "a": 0,
+          "explain": "Négatif : ない + ほうがいい."
+        },
+        {
+          "id": "n4-85-e07", "type": "order", "uses": [],
+          "fr": "J'aurais dû me lever plus tôt.",
+          "tokens": ["もっと", "{早|はや}く", "{起|お}きれば", "よかった"],
+          "explain": "{起|お}きる → {起|お}きれば + よかった."
+        },
+        {
+          "id": "n4-85-e08", "type": "choice", "uses": [],
+          "q": "Ton ami a mal aux dents. Quel conseil lui donnes-tu ?",
+          "choices": ["{歯医者|はいしゃ}に{行|い}ったらどう？", "{歯医者|はいしゃ}に{行|い}けばよかった。", "{歯医者|はいしゃ}に{行|い}かなければよかった。", "{歯医者|はいしゃ}に{行|い}ってしまった。"], "a": 0,
+          "explain": "Suggestion : たらどう？"
+        },
+        {
+          "id": "n4-85-e09", "type": "choice", "uses": [],
+          "jp": "こんなに{高|たか}いなら、{買|か}わなけれ＿よかった。", "fr": "Si c'était aussi cher, je n'aurais pas dû l'acheter.",
+          "choices": ["ば", "ばの", "て", "ても"], "a": 0,
+          "explain": "なければよかった = je n'aurais pas dû."
+        },
+        {
+          "id": "n4-85-e10", "type": "choice", "uses": [],
+          "q": "Que signifie : {先生|せんせい}に{聞|き}いたらどうですか。",
+          "choices": ["Et si tu demandais au professeur ?", "Tu aurais dû demander au professeur.", "Le professeur a demandé.", "Ne demande pas au professeur."], "a": 0,
+          "explain": "たらどうですか = suggestion."
+        },
+        {
+          "id": "n4-85-e11", "type": "order", "uses": [],
+          "fr": "Tu ferais mieux de ne pas y aller seul.",
+          "tokens": ["{一人|ひとり}", "で", "{行|い}かない", "ほうが", "いいですよ"],
+          "explain": "ない + ほうがいい."
+        },
+        {
+          "id": "n4-85-e12", "type": "choice", "uses": ["n4-73"],
+          "jp": "{昨日|きのう}のパーティー、{楽|たの}しかったよ。{君|きみ}も{来|く}れ＿よかったのに。", "fr": "La fête d'hier était super. Tu aurais dû venir aussi.",
+          "choices": ["ば", "ても", "て", "ばの"], "a": 0,
+          "explain": "{来|く}る → {来|く}れば + よかったのに (regret pour l'autre)."
+        }
+      ]
+    },
+    {
+      "id": "n4-86",
+      "title": "てもかまわない・なくてもいい : permis, pas besoin",
+      "formula": ["〜てもかまわない = 〜てもいい : c'est permis, ça ne dérange pas", "〜なくてもいい / 〜なくてもかまわない : pas besoin de", "Rappel : 〜なければならない = il faut"],
+      "sections": [
+        {
+          "h": "Permission : てもかまわない",
+          "p": [
+            "かまわない = « ça ne dérange pas ». 〜てもかまいません est un peu plus formel que 〜てもいいです."
+          ],
+          "ex": [
+            { "jp": "ここで{写真|しゃしん}を{撮|と}ってもかまいませんか。", "fr": "Est-ce que je peux prendre des photos ici ?" },
+            { "jp": "{鉛筆|えんぴつ}で{書|か}いてもかまいません。", "fr": "Vous pouvez écrire au crayon." }
+          ]
+        },
+        {
+          "h": "Pas besoin : なくてもいい",
+          "p": [
+            "Négatif : ない → **なくても** + いい / かまわない."
+          ],
+          "ex": [
+            { "jp": "{明日|あした}は{来|こ}なくてもいいです。", "fr": "Tu n'es pas obligé de venir demain." },
+            { "jp": "{全部|ぜんぶ}{食|た}べなくてもかまいません。", "fr": "Ce n'est pas grave si tu ne manges pas tout." },
+            { "jp": "A：{明日|あした}も{来|こ}なければなりませんか。B：いいえ、{来|こ}なくてもいいです。", "fr": "A : Je dois venir demain aussi ? B : Non, pas besoin." }
+          ]
+        },
+        {
+          "h": "Quatre niveaux",
+          "grid": {
+            "head": ["", "sens"],
+            "rows": [
+              ["〜なければならない", "il faut (obligation)"],
+              ["〜なくてもいい", "pas besoin"],
+              ["〜てもいい / 〜てもかまわない", "c'est permis"],
+              ["〜てはいけない", "c'est interdit"]
+            ]
+          }
+        }
+      ],
+      "pieges": [
+        "Pas besoin : なくても (pas ないでも).",
+        "Réponse à 〜なければなりませんか : いいえ、〜なくてもいいです."
+      ],
+      "exercises": [
+        {
+          "id": "n4-86-e01", "type": "choice", "uses": [],
+          "jp": "ここで{写真|しゃしん}を{撮|と}って＿かまいませんか。", "fr": "Est-ce que je peux prendre des photos ici ?",
+          "choices": ["も", "は", "が", "を"], "a": 0,
+          "explain": "Forme て + もかまわない."
+        },
+        {
+          "id": "n4-86-e02", "type": "choice", "uses": [],
+          "jp": "{明日|あした}は{来|こ}＿もいいですよ。", "fr": "Tu n'es pas obligé de venir demain.",
+          "choices": ["なくて", "ないで", "なくで", "ないても"], "a": 0,
+          "explain": "Pas besoin : なくてもいい."
+        },
+        {
+          "id": "n4-86-e03", "type": "choice", "uses": [],
+          "q": "Que signifie : {全部|ぜんぶ}{食|た}べなくてもかまいません。",
+          "choices": ["Ce n'est pas grave si tu ne manges pas tout.", "Tu dois tout manger.", "Il ne faut pas tout manger.", "Il faut manger lentement."], "a": 0,
+          "explain": "なくてもかまわない = pas besoin."
+        },
+        {
+          "id": "n4-86-e04", "type": "choice", "uses": [],
+          "q": "A：{明日|あした}も{来|こ}なければなりませんか。 Tu réponds « non, pas besoin ». Que dis-tu ?",
+          "choices": ["いいえ、{来|こ}なくてもいいです。", "いいえ、{来|き}てはいけません。", "いいえ、{来|こ}なければなりません。", "いいえ、{来|き}てもかまいません。"], "a": 0,
+          "explain": "Pas besoin : なくてもいい."
+        },
+        {
+          "id": "n4-86-e05", "type": "choice", "uses": [],
+          "jp": "{急|いそ}が＿いいですよ。まだ{時間|じかん}がありますから。", "fr": "Pas besoin de te dépêcher. On a encore le temps.",
+          "choices": ["なくても", "ないでも", "なくて", "ないても"], "a": 0,
+          "explain": "ない → なくても + いい."
+        },
+        {
+          "id": "n4-86-e06", "type": "order", "uses": [],
+          "fr": "Vous pouvez écrire au crayon.",
+          "tokens": ["{鉛筆|えんぴつ}", "で", "{書|か}いても", "かまいません"],
+          "explain": "Forme て + もかまいません."
+        },
+        {
+          "id": "n4-86-e07", "type": "choice", "uses": [],
+          "q": "Une seule de ces phrases est correcte. Laquelle ?",
+          "choices": ["{窓|まど}を{開|あ}けてもかまいませんか。", "{窓|まど}を{開|あ}けてでもかまいませんか。", "{窓|まど}を{開|あ}けるもかまいませんか。", "{窓|まど}を{開|あ}けなくてかまいませんか。"], "a": 0,
+          "explain": "Forme て + もかまいませんか."
+        },
+        {
+          "id": "n4-86-e08", "type": "choice", "uses": [],
+          "q": "Laquelle veut dire « pas besoin » ?",
+          "choices": ["{書|か}かなくてもいい", "{書|か}かなければならない", "{書|か}いてはいけない", "{書|か}いてください"], "a": 0,
+          "explain": "なくてもいい = pas besoin."
+        },
+        {
+          "id": "n4-86-e09", "type": "choice", "uses": [],
+          "jp": "このレポートは{英語|えいご}で{書|か}か＿もかまいません。", "fr": "Pour ce rapport, pas besoin d'écrire en anglais.",
+          "choices": ["なくて", "ないで", "なく", "ない"], "a": 0,
+          "explain": "ない → なくても."
+        },
+        {
+          "id": "n4-86-e10", "type": "order", "uses": [],
+          "fr": "Tu n'es pas obligé de venir demain.",
+          "tokens": ["{明日|あした}", "は", "{来|こ}なくても", "いいです"],
+          "explain": "なくてもいいです."
+        },
+        {
+          "id": "n4-86-e11", "type": "choice", "uses": [],
+          "jp": "{名前|なまえ}は{書|か}い＿もいいですが、{住所|じゅうしょ}は{書|か}かなくてもいいです。", "fr": "Vous pouvez écrire votre nom, mais pas besoin d'écrire votre adresse.",
+          "choices": ["て", "た", "で", "ても"], "a": 0,
+          "explain": "{書|か}く → {書|か}いて + もいい."
+        },
+        {
+          "id": "n4-86-e12", "type": "choice", "uses": [],
+          "q": "Que signifie : {靴|くつ}を{脱|ぬ}がなくてもいいですよ。",
+          "choices": ["Pas besoin d'enlever vos chaussures.", "Il faut enlever vos chaussures.", "Il est interdit d'enlever vos chaussures.", "Enlevez vos chaussures, s'il vous plaît."], "a": 0,
+          "explain": "なくてもいい = pas besoin."
+        }
+      ]
+    }
+  ],
+  "test": [
+    {
+      "id": "n4-b17-t01", "type": "choice", "uses": ["n4-82"],
+      "jp": "{医者|いしゃ}に{毎日|まいにち}{歩|ある}く＿{言|い}われました。", "fr": "Le médecin m'a dit de marcher tous les jours.",
+      "choices": ["ように", "ために", "ような", "ようで"], "a": 0,
+      "explain": "Rapporter une consigne : ように{言|い}われる."
+    },
+    {
+      "id": "n4-b17-t02", "type": "choice", "uses": ["n4-83"],
+      "jp": "{友|とも}だち＿もっと{連絡|れんらく}してほしいです。", "fr": "J'aimerais que mon ami me donne plus souvent des nouvelles.",
+      "choices": ["に", "が", "を", "で"], "a": 0,
+      "explain": "てほしい : la personne prend に."
+    },
+    {
+      "id": "n4-b17-t03", "type": "choice", "uses": ["n4-84"],
+      "jp": "{私|わたし}の{夢|ゆめ}は{世界中|せかいじゅう}を{旅行|りょこう}する＿です。", "fr": "Mon rêve, c'est de voyager dans le monde entier.",
+      "choices": ["こと", "の", "もの", "ところ"], "a": 0,
+      "explain": "Avant です : こと."
+    },
+    {
+      "id": "n4-b17-t04", "type": "choice", "uses": ["n4-85"],
+      "jp": "{昨日|きのう}もっと{早|はや}く{寝|ね}れ＿よかった。", "fr": "Hier, j'aurais dû me coucher plus tôt.",
+      "choices": ["ば", "ても", "て", "ばの"], "a": 0,
+      "explain": "{寝|ね}る → {寝|ね}れば + よかった."
+    },
+    {
+      "id": "n4-b17-t05", "type": "choice", "uses": ["n4-86"],
+      "jp": "ここでは{靴|くつ}を{脱|ぬ}が＿もいいです。", "fr": "Ici, pas besoin d'enlever ses chaussures.",
+      "choices": ["なくて", "ないで", "なく", "ないても"], "a": 0,
+      "explain": "なくてもいい."
+    },
+    {
+      "id": "n4-b17-t06", "type": "choice", "uses": ["n4-82"],
+      "q": "Que signifie : {先生|せんせい}に{宿題|しゅくだい}を{出|だ}すように{言|い}われました。",
+      "choices": ["Le professeur m'a dit de rendre mes devoirs.", "J'ai dit au professeur de rendre les devoirs.", "Le professeur a rendu mes devoirs.", "Le professeur a dit qu'il donnerait des devoirs."], "a": 0,
+      "explain": "ように{言|い}われる = on m'a dit de."
+    },
+    {
+      "id": "n4-b17-t07", "type": "order", "uses": ["n4-83"],
+      "fr": "Je voudrais que tu m'apprennes le japonais.",
+      "tokens": ["{日本語|にほんご}", "を", "{教|おし}えて", "ほしいです"],
+      "explain": "て + ほしい."
+    },
+    {
+      "id": "n4-b17-t08", "type": "choice", "uses": ["n4-84"],
+      "q": "Nom de qualité de {重|おも}い ?",
+      "choices": ["{重|おも}さ", "{重|おも}いさ", "{重|おも}くさ", "{重|おも}かさ"], "a": 0,
+      "explain": "Adj. い sans い + さ."
+    },
+    {
+      "id": "n4-b17-t09", "type": "choice", "uses": ["n4-85", "n4-86"],
+      "q": "Ton ami tousse beaucoup. Quel conseil ?",
+      "choices": ["{病院|びょういん}に{行|い}ったほうがいいよ。", "{病院|びょういん}に{行|い}けばよかったよ。", "{病院|びょういん}に{行|い}かなくてもいいよ。", "{病院|びょういん}に{行|い}ってはいけないよ。"], "a": 0,
+      "explain": "Conseil : たほうがいい."
+    },
+    {
+      "id": "n4-b17-t10", "type": "choice", "uses": ["n4-86"],
+      "jp": "{全部|ぜんぶ}{答|こた}えなくても＿。", "fr": "Pas besoin de répondre à tout.",
+      "choices": ["かまいません", "かまいます", "かまわります", "かまえません"], "a": 0,
+      "explain": "なくてもかまいません."
+    },
+    {
+      "id": "n4-b17-t11", "type": "order", "uses": ["n4-84"],
+      "fr": "J'ai vu des enfants jouer au parc.",
+      "tokens": ["{公園|こうえん}", "で", "{子|こ}どもたち", "が", "{遊|あそ}んでいる", "の", "を", "{見|み}ました"],
+      "alt": [["{子|こ}どもたち", "が", "{公園|こうえん}", "で", "{遊|あそ}んでいる", "の", "を", "{見|み}ました"]],
+      "explain": "Perception ({見|み}る) : の."
+    },
+    {
+      "id": "n4-b17-t12", "type": "choice", "uses": ["n4-85"],
+      "jp": "お{金|かね}がないなら、アルバイトをし＿どうですか。", "fr": "Si tu n'as pas d'argent, et si tu faisais un petit boulot ?",
+      "choices": ["たら", "ても", "て", "ば"], "a": 0,
+      "explain": "Suggestion : たらどうですか."
+    },
+    {
+      "id": "n4-b17-t13", "type": "choice", "uses": ["n4-83"],
+      "q": "Une seule de ces phrases est correcte. Laquelle ?",
+      "choices": ["{母|はは}に{早|はや}く{帰|かえ}ってきてほしいです。", "{母|はは}が{早|はや}く{帰|かえ}ってきたいです。", "{母|はは}に{早|はや}く{帰|かえ}ってきほしいです。", "{母|はは}に{早|はや}く{帰|かえ}るほしいです。"], "a": 0,
+      "explain": "Personne + に + て + ほしい."
+    },
+    {
+      "id": "n4-b17-t14", "type": "choice", "uses": ["n4-82"],
+      "jp": "{子|こ}どもたちに、{道|みち}で{遊|あそ}ばない＿{注意|ちゅうい}しました。", "fr": "J'ai averti les enfants de ne pas jouer dans la rue.",
+      "choices": ["ように", "ために", "ような", "ようで"], "a": 0,
+      "explain": "ない + ように{注意|ちゅうい}する."
+    },
+    {
+      "id": "n4-b17-t15", "type": "choice", "uses": ["n4-85", "n4-73"],
+      "q": "Que signifie : もっと{早|はや}く{言|い}ってくれればよかったのに。",
+      "choices": ["Tu aurais dû me le dire plus tôt.", "Tu me l'as dit trop tôt.", "Je te l'ai dit plus tôt.", "Ne me le dis pas maintenant."], "a": 0,
+      "explain": "〜てくれればよかったのに = regret sur ce que l'autre n'a pas fait."
+    }
+  ]
+}
