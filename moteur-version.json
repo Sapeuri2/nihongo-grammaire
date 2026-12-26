@@ -1,10 +1,11 @@
 {
- "version": "53b6652",
- "date": "2026-12-11T01:58:55+00:00",
+ "version": "18374b4",
+ "date": "2026-12-26T07:22:40+00:00",
  "source": "https://github.com/Sapeuri2/nihongo-central",
  "avertissement": "Fichiers gérés par l'agent central : ne pas les modifier dans ce dépôt.",
  "fichiers": {
-  "MOTEUR.md": "6d62a86353ef37b0fe12eed1ad9b4a79e70b4fd2",
+  "MOTEUR.md": "b940553235b7bb42e56d8748e882f4396dcf05fb",
+  "css/jeux.css": "696194e9ce8516975d8a4b91fc5f0660a3e11700",
   "css/rappels.css": "f76a8e98eb69c322e19cdf384ceed43163db7411",
   "css/style.css": "0a2af49d9aee05d086fdc2227deb08a7aa8c23ef",
   "css/theme.css": "aeedaf745f92606e668fea1c2e5dd2d710437396",
@@ -16,6 +17,8 @@
   "js/config.js": "4e09cf013f0fdd9930dab293f7ea34adf32b60c3",
   "js/contexte.js": "b1eb44aa81c9ec525ded347e45db9442e30246df",
   "js/cours.js": "94200b8c6c4444f8020cb458927b5b8c8a2c2a36",
+  "js/jeux-donnees.js": "a6ce56a18df08b180ed9ebf9d3384a9d56211a91",
+  "js/jeux.js": "c48445d24fb8c407a3fc1d75b2f37db72e83826f",
   "js/liste.js": "ef09e9232b413b5739e646a4378e514e99c6e0c4",
   "js/ma-liste.js": "903dd5100c25851f96ebe299d3d00374094544b6",
   "js/masque.js": "48f411c4b81a648a707bcf01d424f85421ea5a87",
@@ -31,7 +34,7 @@
   "js/ui.js": "a4390fac29bb8e45dfeee5af6415c7d0f6fdee51",
   "js/vues.js": "3869005ad655d4de7b45dfa91a20288f5317e4da",
   "manifest.webmanifest": "17960f5ee3f5b529f2d4253d298f520b0a1a37f3",
-  "sw.js": "a7e597d1fca76f4d8128bac988909aa419b43548",
+  "sw.js": "fbd1a23972104a90d5e9e77db110c0e502b06a87",
   "tools/test-parcours-init.js": "3b1892d7c68116744e7839e50ffbb8c26cf38dc7",
   "tools/test-parcours.mjs": "24592a8b6eaa5920fb85999c578a6d56b8e84fde",
   "tools/verifier.mjs": "d1edcd466374358454e8ddd65e050deeac7cb96f"
